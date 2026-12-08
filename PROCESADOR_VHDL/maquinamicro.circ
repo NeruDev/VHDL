@@ -1,0 +1,1725 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="3.8.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v3.8.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1">
+    <tool name="NOT Gate">
+      <a name="size" val="20"/>
+    </tool>
+  </lib>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4"/>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#TTL" name="6"/>
+  <lib desc="#TCL" name="7"/>
+  <lib desc="#Base" name="8"/>
+  <lib desc="#BFH-Praktika" name="9"/>
+  <lib desc="#Input/Output-Extra" name="10"/>
+  <lib desc="#Soc" name="11"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="8" map="Button2" name="Poke Tool"/>
+    <tool lib="8" map="Button3" name="Menu Tool"/>
+    <tool lib="8" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="8" name="Poke Tool"/>
+    <tool lib="8" name="Edit Tool"/>
+    <tool lib="8" name="Wiring Tool"/>
+    <tool lib="8" name="Text Tool"/>
+    <sep/>
+    <tool lib="0" name="Pin"/>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+    </tool>
+    <sep/>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+    <tool lib="1" name="XOR Gate"/>
+    <tool lib="1" name="NAND Gate"/>
+    <tool lib="1" name="NOR Gate"/>
+    <sep/>
+    <tool lib="4" name="D Flip-Flop"/>
+    <tool lib="4" name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="clabelup" val="west"/>
+    <a name="simulationFrequency" val="1000.0"/>
+    <comp lib="0" loc="(100,30)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="dirL"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1030,710)" name="Splitter">
+      <a name="bit0" val="1"/>
+      <a name="bit10" val="0"/>
+      <a name="bit11" val="0"/>
+      <a name="bit12" val="0"/>
+      <a name="bit13" val="0"/>
+      <a name="bit14" val="0"/>
+      <a name="bit15" val="0"/>
+      <a name="bit2" val="1"/>
+      <a name="bit3" val="1"/>
+      <a name="bit4" val="1"/>
+      <a name="bit5" val="1"/>
+      <a name="bit6" val="1"/>
+      <a name="bit7" val="1"/>
+      <a name="bit8" val="0"/>
+      <a name="bit9" val="0"/>
+      <a name="facing" val="west"/>
+      <a name="incoming" val="16"/>
+    </comp>
+    <comp lib="0" loc="(1050,710)" name="Tunnel">
+      <a name="label" val="SalidaHL"/>
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="0" loc="(120,260)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="reset"/>
+    </comp>
+    <comp lib="0" loc="(120,300)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CO"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(120,380)" name="Clock"/>
+    <comp lib="0" loc="(1210,130)" name="Tunnel">
+      <a name="label" val="SalA"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1210,190)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="radix" val="16"/>
+    </comp>
+    <comp lib="0" loc="(1210,530)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="radix" val="16"/>
+    </comp>
+    <comp lib="0" loc="(1210,590)" name="Tunnel">
+      <a name="label" val="SalB"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1260,740)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="salidaPC"/>
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="0" loc="(1260,780)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalidaHL"/>
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="0" loc="(130,420)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="reset"/>
+    </comp>
+    <comp lib="0" loc="(130,770)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BusDatos"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(130,810)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Lri"/>
+    </comp>
+    <comp lib="0" loc="(130,840)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(130,870)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Clear"/>
+    </comp>
+    <comp lib="0" loc="(1300,840)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SelDir"/>
+    </comp>
+    <comp lib="0" loc="(1390,180)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+      <a name="radix" val="16"/>
+    </comp>
+    <comp lib="0" loc="(1390,40)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+      <a name="radix" val="16"/>
+    </comp>
+    <comp lib="0" loc="(140,420)" name="Tunnel">
+      <a name="label" val="reset"/>
+    </comp>
+    <comp lib="0" loc="(1400,800)" name="Splitter">
+      <a name="appear" val="right"/>
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="1"/>
+      <a name="bit11" val="1"/>
+      <a name="bit12" val="1"/>
+      <a name="bit13" val="1"/>
+      <a name="bit14" val="1"/>
+      <a name="bit15" val="1"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="1"/>
+      <a name="bit9" val="1"/>
+      <a name="incoming" val="16"/>
+    </comp>
+    <comp lib="0" loc="(1410,320)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(1420,760)" name="Tunnel">
+      <a name="label" val="dir"/>
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="0" loc="(1450,130)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalB"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1450,270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ope"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(1450,90)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalA"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1460,810)" name="Tunnel">
+      <a name="label" val="dirL"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1460,850)" name="Tunnel">
+      <a name="label" val="dirH"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(150,380)" name="Tunnel">
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(1550,300)" name="Ground"/>
+    <comp lib="0" loc="(1550,340)" name="Constant">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1550,390)" name="Ground"/>
+    <comp lib="0" loc="(1550,490)" name="Ground"/>
+    <comp lib="0" loc="(1550,590)" name="Ground"/>
+    <comp lib="0" loc="(1550,630)" name="Constant">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1680,760)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalidaFlags"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1680,800)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="LF"/>
+    </comp>
+    <comp lib="0" loc="(1680,830)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(1680,860)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Clear"/>
+    </comp>
+    <comp lib="0" loc="(170,180)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(1720,510)" name="Ground"/>
+    <comp lib="0" loc="(1740,430)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="1"/>
+      <a name="incoming" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1750,370)" name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(180,240)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(180,280)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Flags"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1810,760)" name="Tunnel">
+      <a name="label" val="Flags"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1870,460)" name="Constant">
+      <a name="value" val="0x0"/>
+    </comp>
+    <comp lib="0" loc="(1910,350)" name="Splitter">
+      <a name="facing" val="west"/>
+      <a name="fanout" val="8"/>
+      <a name="incoming" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1920,90)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="radix" val="16"/>
+    </comp>
+    <comp lib="0" loc="(1930,170)" name="Tunnel">
+      <a name="label" val="SalidaALU"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1960,350)" name="Tunnel">
+      <a name="label" val="SalidaFlags"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1970,280)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+    </comp>
+    <comp lib="0" loc="(2010,760)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalidaALU"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(2010,810)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalAlu"/>
+    </comp>
+    <comp lib="0" loc="(2130,760)" name="Tunnel">
+      <a name="label" val="BusDatos"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(260,770)" name="Tunnel">
+      <a name="label" val="CO"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(290,680)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalidaHL"/>
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="0" loc="(320,680)" name="Tunnel">
+      <a name="label" val="EntradaPC"/>
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="0" loc="(440,760)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Lpc"/>
+    </comp>
+    <comp lib="0" loc="(440,800)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(440,830)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Clear"/>
+    </comp>
+    <comp lib="0" loc="(440,860)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Ipc"/>
+    </comp>
+    <comp lib="0" loc="(440,900)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="EntradaPC"/>
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="0" loc="(470,240)" name="Tunnel">
+      <a name="label" val="Clear"/>
+    </comp>
+    <comp lib="0" loc="(470,280)" name="Tunnel">
+      <a name="label" val="Ipc"/>
+    </comp>
+    <comp lib="0" loc="(470,320)" name="Tunnel">
+      <a name="label" val="inicia"/>
+    </comp>
+    <comp lib="0" loc="(470,360)" name="Tunnel">
+      <a name="label" val="oe"/>
+    </comp>
+    <comp lib="0" loc="(470,400)" name="Tunnel">
+      <a name="label" val="LH"/>
+    </comp>
+    <comp lib="0" loc="(470,440)" name="Tunnel">
+      <a name="label" val="Lri"/>
+    </comp>
+    <comp lib="0" loc="(470,480)" name="Tunnel">
+      <a name="label" val="SelRegRA"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(470,520)" name="Tunnel">
+      <a name="label" val="wr"/>
+    </comp>
+    <comp lib="0" loc="(470,560)" name="Tunnel">
+      <a name="label" val="SalAlu"/>
+    </comp>
+    <comp lib="0" loc="(470,600)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+    </comp>
+    <comp lib="0" loc="(520,180)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="radix" val="16"/>
+    </comp>
+    <comp lib="0" loc="(540,140)" name="Tunnel">
+      <a name="label" val="BusDatos"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(540,720)" name="Power"/>
+    <comp lib="0" loc="(560,260)" name="Tunnel">
+      <a name="label" val="Lpc"/>
+    </comp>
+    <comp lib="0" loc="(560,300)" name="Tunnel">
+      <a name="label" val="SelDir"/>
+    </comp>
+    <comp lib="0" loc="(560,340)" name="Tunnel">
+      <a name="label" val="cs"/>
+    </comp>
+    <comp lib="0" loc="(560,380)" name="Tunnel">
+      <a name="label" val="we"/>
+    </comp>
+    <comp lib="0" loc="(560,420)" name="Tunnel">
+      <a name="label" val="LL"/>
+    </comp>
+    <comp lib="0" loc="(560,460)" name="Tunnel">
+      <a name="label" val="SelRegW"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(560,500)" name="Tunnel">
+      <a name="label" val="SelRegRB"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(560,540)" name="Tunnel">
+      <a name="label" val="ope"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(560,580)" name="Tunnel">
+      <a name="label" val="LF"/>
+    </comp>
+    <comp lib="0" loc="(560,620)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+    </comp>
+    <comp lib="0" loc="(580,770)" name="Tunnel">
+      <a name="label" val="salidaPC"/>
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="0" loc="(760,150)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+      <a name="radix" val="16"/>
+    </comp>
+    <comp lib="0" loc="(790,760)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="LH"/>
+    </comp>
+    <comp lib="0" loc="(790,790)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="LL"/>
+    </comp>
+    <comp lib="0" loc="(790,820)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(790,850)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Clear"/>
+    </comp>
+    <comp lib="0" loc="(790,890)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BusDatos"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(810,260)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(810,340)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="wr"/>
+    </comp>
+    <comp lib="0" loc="(830,440)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(840,540)" name="Probe">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(850,50)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BusDatos"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(850,580)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(850,610)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Clear"/>
+    </comp>
+    <comp lib="0" loc="(860,410)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SelRegW"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(870,210)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SelRegRA"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(870,50)" name="Tunnel">
+      <a name="label" val="entDat"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(870,510)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SelRegRB"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(870,90)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="entDat"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(90,120)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(90,60)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="we"/>
+    </comp>
+    <comp lib="0" loc="(90,90)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="oe"/>
+    </comp>
+    <comp lib="1" loc="(1590,160)" name="OR Gate">
+      <a name="size" val="30"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(1590,200)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(1590,240)" name="NOT Gate">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(2090,760)" name="Controlled Buffer">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(450,340)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="1" loc="(450,360)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="2" loc="(1170,130)" name="Multiplexer">
+      <a name="select" val="3"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="2" loc="(1170,590)" name="Multiplexer">
+      <a name="select" val="3"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="2" loc="(1350,760)" name="Multiplexer">
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="2" loc="(1800,170)" name="Multiplexer">
+      <a name="select" val="3"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="2" loc="(1800,540)" name="Multiplexer">
+      <a name="select" val="3"/>
+    </comp>
+    <comp lib="2" loc="(860,340)" name="Demultiplexer">
+      <a name="select" val="3"/>
+    </comp>
+    <comp lib="3" loc="(1600,330)" name="Subtractor"/>
+    <comp lib="3" loc="(1600,420)" name="Adder"/>
+    <comp lib="3" loc="(1600,520)" name="Subtractor"/>
+    <comp lib="3" loc="(1600,620)" name="Adder"/>
+    <comp lib="3" loc="(1800,360)" name="Comparator"/>
+    <comp lib="4" loc="(1030,160)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(1030,240)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(1030,310)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(1030,380)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(1030,450)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(1030,540)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(1030,610)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(1030,90)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(1770,760)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(200,50)" name="RAM">
+      <a name="appearance" val="classic"/>
+      <a name="asyncread" val="true"/>
+      <a name="databus" val="bidir"/>
+    </comp>
+    <comp lib="4" loc="(220,770)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(560,770)" name="Counter">
+      <a name="appearance" val="classic"/>
+      <a name="max" val="0xffff"/>
+      <a name="width" val="16"/>
+    </comp>
+    <comp lib="4" loc="(880,750)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="4" loc="(970,750)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="8" loc="(1005,35)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="br"/>
+    </comp>
+    <comp lib="8" loc="(1320,715)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="muxpchl"/>
+    </comp>
+    <comp lib="8" loc="(1635,50)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="alu"/>
+    </comp>
+    <comp lib="8" loc="(1755,725)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="flags"/>
+    </comp>
+    <comp lib="8" loc="(1785,410)" name="Text">
+      <a name="text" val="FS"/>
+    </comp>
+    <comp lib="8" loc="(1820,340)" name="Text">
+      <a name="text" val="FZ"/>
+    </comp>
+    <comp lib="8" loc="(1820,525)" name="Text">
+      <a name="text" val="FC"/>
+    </comp>
+    <comp lib="8" loc="(205,740)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="ri"/>
+    </comp>
+    <comp lib="8" loc="(2065,725)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="bufferalu"/>
+    </comp>
+    <comp lib="8" loc="(315,35)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="ram"/>
+    </comp>
+    <comp lib="8" loc="(495,735)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="pc"/>
+    </comp>
+    <comp lib="8" loc="(860,710)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="hl"/>
+    </comp>
+    <comp loc="(420,240)" name="control">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <wire from="(100,110)" to="(200,110)"/>
+    <wire from="(100,30)" to="(120,30)"/>
+    <wire from="(100,90)" to="(100,110)"/>
+    <wire from="(1010,110)" to="(1010,120)"/>
+    <wire from="(1010,180)" to="(1010,190)"/>
+    <wire from="(1010,260)" to="(1010,270)"/>
+    <wire from="(1010,330)" to="(1010,340)"/>
+    <wire from="(1010,400)" to="(1010,410)"/>
+    <wire from="(1010,470)" to="(1010,480)"/>
+    <wire from="(1010,560)" to="(1010,570)"/>
+    <wire from="(1010,630)" to="(1010,640)"/>
+    <wire from="(1020,110)" to="(1020,130)"/>
+    <wire from="(1020,180)" to="(1020,200)"/>
+    <wire from="(1020,260)" to="(1020,280)"/>
+    <wire from="(1020,330)" to="(1020,350)"/>
+    <wire from="(1020,400)" to="(1020,420)"/>
+    <wire from="(1020,470)" to="(1020,490)"/>
+    <wire from="(1020,560)" to="(1020,580)"/>
+    <wire from="(1020,630)" to="(1020,650)"/>
+    <wire from="(1030,160)" to="(1050,160)"/>
+    <wire from="(1030,240)" to="(1060,240)"/>
+    <wire from="(1030,310)" to="(1070,310)"/>
+    <wire from="(1030,380)" to="(1080,380)"/>
+    <wire from="(1030,450)" to="(1090,450)"/>
+    <wire from="(1030,540)" to="(1100,540)"/>
+    <wire from="(1030,610)" to="(1040,610)"/>
+    <wire from="(1030,710)" to="(1050,710)"/>
+    <wire from="(1030,90)" to="(1040,90)"/>
+    <wire from="(1040,550)" to="(1130,550)"/>
+    <wire from="(1040,610)" to="(1040,620)"/>
+    <wire from="(1040,620)" to="(1110,620)"/>
+    <wire from="(1040,90)" to="(1040,550)"/>
+    <wire from="(1040,90)" to="(1130,90)"/>
+    <wire from="(1050,100)" to="(1050,160)"/>
+    <wire from="(1050,100)" to="(1130,100)"/>
+    <wire from="(1050,160)" to="(1050,560)"/>
+    <wire from="(1050,560)" to="(1130,560)"/>
+    <wire from="(1060,110)" to="(1060,240)"/>
+    <wire from="(1060,110)" to="(1130,110)"/>
+    <wire from="(1060,240)" to="(1060,570)"/>
+    <wire from="(1060,570)" to="(1130,570)"/>
+    <wire from="(1070,120)" to="(1070,310)"/>
+    <wire from="(1070,120)" to="(1130,120)"/>
+    <wire from="(1070,310)" to="(1070,580)"/>
+    <wire from="(1070,580)" to="(1130,580)"/>
+    <wire from="(1080,130)" to="(1080,380)"/>
+    <wire from="(1080,130)" to="(1130,130)"/>
+    <wire from="(1080,380)" to="(1080,590)"/>
+    <wire from="(1080,590)" to="(1130,590)"/>
+    <wire from="(1090,140)" to="(1090,450)"/>
+    <wire from="(1090,140)" to="(1130,140)"/>
+    <wire from="(1090,450)" to="(1090,600)"/>
+    <wire from="(1090,600)" to="(1130,600)"/>
+    <wire from="(110,100)" to="(200,100)"/>
+    <wire from="(110,60)" to="(110,100)"/>
+    <wire from="(1100,150)" to="(1100,540)"/>
+    <wire from="(1100,150)" to="(1130,150)"/>
+    <wire from="(1100,540)" to="(1100,610)"/>
+    <wire from="(1100,610)" to="(1130,610)"/>
+    <wire from="(1110,160)" to="(1110,620)"/>
+    <wire from="(1110,160)" to="(1130,160)"/>
+    <wire from="(1110,620)" to="(1130,620)"/>
+    <wire from="(1150,170)" to="(1150,210)"/>
+    <wire from="(1150,630)" to="(1150,650)"/>
+    <wire from="(1150,650)" to="(1290,650)"/>
+    <wire from="(1170,130)" to="(1190,130)"/>
+    <wire from="(1170,590)" to="(1190,590)"/>
+    <wire from="(1190,130)" to="(1190,190)"/>
+    <wire from="(1190,130)" to="(1210,130)"/>
+    <wire from="(1190,190)" to="(1210,190)"/>
+    <wire from="(1190,530)" to="(1190,590)"/>
+    <wire from="(1190,530)" to="(1210,530)"/>
+    <wire from="(1190,590)" to="(1210,590)"/>
+    <wire from="(120,260)" to="(200,260)"/>
+    <wire from="(120,30)" to="(120,60)"/>
+    <wire from="(120,300)" to="(200,300)"/>
+    <wire from="(120,380)" to="(150,380)"/>
+    <wire from="(120,60)" to="(180,60)"/>
+    <wire from="(1260,740)" to="(1280,740)"/>
+    <wire from="(1260,780)" to="(1280,780)"/>
+    <wire from="(1280,740)" to="(1280,750)"/>
+    <wire from="(1280,750)" to="(1320,750)"/>
+    <wire from="(1280,770)" to="(1280,780)"/>
+    <wire from="(1280,770)" to="(1320,770)"/>
+    <wire from="(1290,510)" to="(1290,650)"/>
+    <wire from="(130,420)" to="(140,420)"/>
+    <wire from="(130,770)" to="(190,770)"/>
+    <wire from="(130,810)" to="(160,810)"/>
+    <wire from="(130,840)" to="(200,840)"/>
+    <wire from="(130,870)" to="(210,870)"/>
+    <wire from="(1300,840)" to="(1330,840)"/>
+    <wire from="(1330,780)" to="(1330,840)"/>
+    <wire from="(1350,760)" to="(1380,760)"/>
+    <wire from="(1380,760)" to="(1380,800)"/>
+    <wire from="(1380,760)" to="(1420,760)"/>
+    <wire from="(1380,800)" to="(1400,800)"/>
+    <wire from="(1390,180)" to="(1470,180)"/>
+    <wire from="(1390,40)" to="(1490,40)"/>
+    <wire from="(1410,320)" to="(1460,320)"/>
+    <wire from="(1420,810)" to="(1460,810)"/>
+    <wire from="(1420,820)" to="(1440,820)"/>
+    <wire from="(1440,820)" to="(1440,850)"/>
+    <wire from="(1440,850)" to="(1460,850)"/>
+    <wire from="(1450,130)" to="(1470,130)"/>
+    <wire from="(1450,270)" to="(1460,270)"/>
+    <wire from="(1450,90)" to="(1490,90)"/>
+    <wire from="(1460,270)" to="(1460,320)"/>
+    <wire from="(1460,270)" to="(1480,270)"/>
+    <wire from="(1470,130)" to="(1470,180)"/>
+    <wire from="(1470,130)" to="(1500,130)"/>
+    <wire from="(1480,270)" to="(1480,680)"/>
+    <wire from="(1480,270)" to="(1780,270)"/>
+    <wire from="(1480,680)" to="(1780,680)"/>
+    <wire from="(1490,40)" to="(1490,90)"/>
+    <wire from="(1490,90)" to="(1520,90)"/>
+    <wire from="(1500,130)" to="(1500,170)"/>
+    <wire from="(1500,170)" to="(1500,210)"/>
+    <wire from="(1500,170)" to="(1560,170)"/>
+    <wire from="(1500,210)" to="(1500,430)"/>
+    <wire from="(1500,210)" to="(1560,210)"/>
+    <wire from="(1500,430)" to="(1500,530)"/>
+    <wire from="(1500,430)" to="(1560,430)"/>
+    <wire from="(1500,530)" to="(1560,530)"/>
+    <wire from="(1520,130)" to="(1520,150)"/>
+    <wire from="(1520,130)" to="(1760,130)"/>
+    <wire from="(1520,150)" to="(1520,190)"/>
+    <wire from="(1520,150)" to="(1560,150)"/>
+    <wire from="(1520,190)" to="(1520,240)"/>
+    <wire from="(1520,190)" to="(1560,190)"/>
+    <wire from="(1520,240)" to="(1520,320)"/>
+    <wire from="(1520,240)" to="(1560,240)"/>
+    <wire from="(1520,320)" to="(1520,410)"/>
+    <wire from="(1520,320)" to="(1560,320)"/>
+    <wire from="(1520,410)" to="(1520,510)"/>
+    <wire from="(1520,410)" to="(1560,410)"/>
+    <wire from="(1520,510)" to="(1520,610)"/>
+    <wire from="(1520,510)" to="(1560,510)"/>
+    <wire from="(1520,610)" to="(1560,610)"/>
+    <wire from="(1520,90)" to="(1520,130)"/>
+    <wire from="(1550,290)" to="(1550,300)"/>
+    <wire from="(1550,290)" to="(1580,290)"/>
+    <wire from="(1550,340)" to="(1560,340)"/>
+    <wire from="(1550,380)" to="(1550,390)"/>
+    <wire from="(1550,380)" to="(1580,380)"/>
+    <wire from="(1550,480)" to="(1550,490)"/>
+    <wire from="(1550,480)" to="(1580,480)"/>
+    <wire from="(1550,580)" to="(1550,590)"/>
+    <wire from="(1550,580)" to="(1580,580)"/>
+    <wire from="(1550,630)" to="(1560,630)"/>
+    <wire from="(1580,290)" to="(1580,310)"/>
+    <wire from="(1580,350)" to="(1580,360)"/>
+    <wire from="(1580,360)" to="(1700,360)"/>
+    <wire from="(1580,380)" to="(1580,400)"/>
+    <wire from="(1580,440)" to="(1580,460)"/>
+    <wire from="(1580,460)" to="(1690,460)"/>
+    <wire from="(1580,480)" to="(1580,500)"/>
+    <wire from="(1580,540)" to="(1580,560)"/>
+    <wire from="(1580,560)" to="(1760,560)"/>
+    <wire from="(1580,580)" to="(1580,600)"/>
+    <wire from="(1580,640)" to="(1580,660)"/>
+    <wire from="(1580,660)" to="(1690,660)"/>
+    <wire from="(1590,160)" to="(1600,160)"/>
+    <wire from="(1590,200)" to="(1620,200)"/>
+    <wire from="(1590,240)" to="(1630,240)"/>
+    <wire from="(160,780)" to="(160,810)"/>
+    <wire from="(160,780)" to="(190,780)"/>
+    <wire from="(1600,140)" to="(1600,160)"/>
+    <wire from="(1600,140)" to="(1760,140)"/>
+    <wire from="(1600,330)" to="(1640,330)"/>
+    <wire from="(1600,420)" to="(1650,420)"/>
+    <wire from="(1600,520)" to="(1660,520)"/>
+    <wire from="(1600,620)" to="(1670,620)"/>
+    <wire from="(1620,150)" to="(1620,200)"/>
+    <wire from="(1620,150)" to="(1760,150)"/>
+    <wire from="(1630,160)" to="(1630,240)"/>
+    <wire from="(1630,160)" to="(1760,160)"/>
+    <wire from="(1640,170)" to="(1640,330)"/>
+    <wire from="(1640,170)" to="(1760,170)"/>
+    <wire from="(1650,180)" to="(1650,420)"/>
+    <wire from="(1650,180)" to="(1760,180)"/>
+    <wire from="(1660,190)" to="(1660,520)"/>
+    <wire from="(1660,190)" to="(1760,190)"/>
+    <wire from="(1670,200)" to="(1670,620)"/>
+    <wire from="(1670,200)" to="(1760,200)"/>
+    <wire from="(1680,760)" to="(1740,760)"/>
+    <wire from="(1680,800)" to="(1710,800)"/>
+    <wire from="(1680,830)" to="(1750,830)"/>
+    <wire from="(1680,860)" to="(1760,860)"/>
+    <wire from="(1690,460)" to="(1690,550)"/>
+    <wire from="(1690,550)" to="(1760,550)"/>
+    <wire from="(1690,570)" to="(1690,660)"/>
+    <wire from="(1690,570)" to="(1760,570)"/>
+    <wire from="(170,180)" to="(180,180)"/>
+    <wire from="(1700,360)" to="(1700,540)"/>
+    <wire from="(1700,540)" to="(1760,540)"/>
+    <wire from="(1710,770)" to="(1710,800)"/>
+    <wire from="(1710,770)" to="(1740,770)"/>
+    <wire from="(1720,290)" to="(1720,350)"/>
+    <wire from="(1720,290)" to="(1820,290)"/>
+    <wire from="(1720,350)" to="(1720,440)"/>
+    <wire from="(1720,350)" to="(1760,350)"/>
+    <wire from="(1720,440)" to="(1740,440)"/>
+    <wire from="(1720,500)" to="(1720,510)"/>
+    <wire from="(1720,500)" to="(1740,500)"/>
+    <wire from="(1740,430)" to="(1740,440)"/>
+    <wire from="(1740,500)" to="(1740,510)"/>
+    <wire from="(1740,500)" to="(1760,500)"/>
+    <wire from="(1740,510)" to="(1740,520)"/>
+    <wire from="(1740,510)" to="(1760,510)"/>
+    <wire from="(1740,520)" to="(1740,530)"/>
+    <wire from="(1740,520)" to="(1760,520)"/>
+    <wire from="(1740,530)" to="(1760,530)"/>
+    <wire from="(1750,370)" to="(1760,370)"/>
+    <wire from="(1750,780)" to="(1750,830)"/>
+    <wire from="(1760,420)" to="(1850,420)"/>
+    <wire from="(1760,780)" to="(1760,860)"/>
+    <wire from="(1770,760)" to="(1810,760)"/>
+    <wire from="(1780,210)" to="(1780,270)"/>
+    <wire from="(1780,580)" to="(1780,680)"/>
+    <wire from="(180,240)" to="(200,240)"/>
+    <wire from="(180,280)" to="(200,280)"/>
+    <wire from="(180,60)" to="(180,180)"/>
+    <wire from="(180,60)" to="(200,60)"/>
+    <wire from="(1800,170)" to="(1820,170)"/>
+    <wire from="(1800,360)" to="(1890,360)"/>
+    <wire from="(1800,540)" to="(1840,540)"/>
+    <wire from="(1820,170)" to="(1820,290)"/>
+    <wire from="(1820,170)" to="(1880,170)"/>
+    <wire from="(1840,370)" to="(1840,540)"/>
+    <wire from="(1840,370)" to="(1890,370)"/>
+    <wire from="(1850,380)" to="(1850,420)"/>
+    <wire from="(1850,380)" to="(1890,380)"/>
+    <wire from="(1870,460)" to="(1880,460)"/>
+    <wire from="(1880,170)" to="(1930,170)"/>
+    <wire from="(1880,390)" to="(1880,400)"/>
+    <wire from="(1880,390)" to="(1890,390)"/>
+    <wire from="(1880,400)" to="(1880,410)"/>
+    <wire from="(1880,400)" to="(1890,400)"/>
+    <wire from="(1880,410)" to="(1880,420)"/>
+    <wire from="(1880,410)" to="(1890,410)"/>
+    <wire from="(1880,420)" to="(1880,430)"/>
+    <wire from="(1880,420)" to="(1890,420)"/>
+    <wire from="(1880,430)" to="(1880,460)"/>
+    <wire from="(1880,430)" to="(1890,430)"/>
+    <wire from="(1880,90)" to="(1880,170)"/>
+    <wire from="(1880,90)" to="(1920,90)"/>
+    <wire from="(1910,350)" to="(1930,350)"/>
+    <wire from="(1930,280)" to="(1930,350)"/>
+    <wire from="(1930,280)" to="(1970,280)"/>
+    <wire from="(1930,350)" to="(1960,350)"/>
+    <wire from="(200,790)" to="(200,840)"/>
+    <wire from="(2010,760)" to="(2070,760)"/>
+    <wire from="(2010,810)" to="(2080,810)"/>
+    <wire from="(2080,770)" to="(2080,810)"/>
+    <wire from="(2090,760)" to="(2130,760)"/>
+    <wire from="(210,790)" to="(210,870)"/>
+    <wire from="(220,770)" to="(260,770)"/>
+    <wire from="(290,680)" to="(320,680)"/>
+    <wire from="(420,240)" to="(470,240)"/>
+    <wire from="(420,260)" to="(560,260)"/>
+    <wire from="(420,280)" to="(470,280)"/>
+    <wire from="(420,300)" to="(560,300)"/>
+    <wire from="(420,320)" to="(470,320)"/>
+    <wire from="(420,340)" to="(430,340)"/>
+    <wire from="(420,360)" to="(430,360)"/>
+    <wire from="(420,380)" to="(560,380)"/>
+    <wire from="(420,400)" to="(470,400)"/>
+    <wire from="(420,420)" to="(560,420)"/>
+    <wire from="(420,440)" to="(470,440)"/>
+    <wire from="(420,460)" to="(560,460)"/>
+    <wire from="(420,480)" to="(470,480)"/>
+    <wire from="(420,500)" to="(560,500)"/>
+    <wire from="(420,520)" to="(470,520)"/>
+    <wire from="(420,540)" to="(560,540)"/>
+    <wire from="(420,560)" to="(470,560)"/>
+    <wire from="(420,580)" to="(560,580)"/>
+    <wire from="(420,600)" to="(470,600)"/>
+    <wire from="(420,620)" to="(560,620)"/>
+    <wire from="(440,760)" to="(530,760)"/>
+    <wire from="(440,800)" to="(540,800)"/>
+    <wire from="(440,830)" to="(550,830)"/>
+    <wire from="(440,860)" to="(500,860)"/>
+    <wire from="(440,900)" to="(480,900)"/>
+    <wire from="(450,140)" to="(500,140)"/>
+    <wire from="(450,340)" to="(560,340)"/>
+    <wire from="(450,360)" to="(470,360)"/>
+    <wire from="(480,770)" to="(480,900)"/>
+    <wire from="(480,770)" to="(530,770)"/>
+    <wire from="(500,140)" to="(500,180)"/>
+    <wire from="(500,140)" to="(540,140)"/>
+    <wire from="(500,180)" to="(520,180)"/>
+    <wire from="(500,780)" to="(500,860)"/>
+    <wire from="(500,780)" to="(530,780)"/>
+    <wire from="(540,720)" to="(540,750)"/>
+    <wire from="(540,790)" to="(540,800)"/>
+    <wire from="(550,790)" to="(550,830)"/>
+    <wire from="(560,770)" to="(580,770)"/>
+    <wire from="(760,150)" to="(890,150)"/>
+    <wire from="(790,760)" to="(850,760)"/>
+    <wire from="(790,790)" to="(930,790)"/>
+    <wire from="(790,820)" to="(860,820)"/>
+    <wire from="(790,850)" to="(870,850)"/>
+    <wire from="(790,890)" to="(830,890)"/>
+    <wire from="(810,260)" to="(890,260)"/>
+    <wire from="(810,340)" to="(860,340)"/>
+    <wire from="(830,440)" to="(880,440)"/>
+    <wire from="(830,750)" to="(830,890)"/>
+    <wire from="(830,750)" to="(850,750)"/>
+    <wire from="(830,890)" to="(920,890)"/>
+    <wire from="(840,540)" to="(890,540)"/>
+    <wire from="(850,50)" to="(870,50)"/>
+    <wire from="(850,580)" to="(950,580)"/>
+    <wire from="(850,610)" to="(960,610)"/>
+    <wire from="(860,410)" to="(880,410)"/>
+    <wire from="(860,770)" to="(860,820)"/>
+    <wire from="(860,820)" to="(950,820)"/>
+    <wire from="(870,210)" to="(890,210)"/>
+    <wire from="(870,510)" to="(890,510)"/>
+    <wire from="(870,770)" to="(870,850)"/>
+    <wire from="(870,850)" to="(960,850)"/>
+    <wire from="(870,90)" to="(890,90)"/>
+    <wire from="(880,380)" to="(880,410)"/>
+    <wire from="(880,410)" to="(880,440)"/>
+    <wire from="(880,750)" to="(900,750)"/>
+    <wire from="(890,210)" to="(1150,210)"/>
+    <wire from="(890,210)" to="(890,260)"/>
+    <wire from="(890,510)" to="(1290,510)"/>
+    <wire from="(890,510)" to="(890,540)"/>
+    <wire from="(890,90)" to="(890,150)"/>
+    <wire from="(890,90)" to="(980,90)"/>
+    <wire from="(90,120)" to="(200,120)"/>
+    <wire from="(90,60)" to="(110,60)"/>
+    <wire from="(90,90)" to="(100,90)"/>
+    <wire from="(900,300)" to="(910,300)"/>
+    <wire from="(900,310)" to="(920,310)"/>
+    <wire from="(900,320)" to="(930,320)"/>
+    <wire from="(900,330)" to="(940,330)"/>
+    <wire from="(900,340)" to="(940,340)"/>
+    <wire from="(900,350)" to="(930,350)"/>
+    <wire from="(900,360)" to="(920,360)"/>
+    <wire from="(900,370)" to="(910,370)"/>
+    <wire from="(900,720)" to="(1010,720)"/>
+    <wire from="(900,720)" to="(900,750)"/>
+    <wire from="(910,100)" to="(1000,100)"/>
+    <wire from="(910,100)" to="(910,300)"/>
+    <wire from="(910,370)" to="(910,620)"/>
+    <wire from="(910,620)" to="(1000,620)"/>
+    <wire from="(920,170)" to="(1000,170)"/>
+    <wire from="(920,170)" to="(920,310)"/>
+    <wire from="(920,360)" to="(920,550)"/>
+    <wire from="(920,550)" to="(1000,550)"/>
+    <wire from="(920,750)" to="(920,890)"/>
+    <wire from="(920,750)" to="(940,750)"/>
+    <wire from="(930,250)" to="(1000,250)"/>
+    <wire from="(930,250)" to="(930,320)"/>
+    <wire from="(930,350)" to="(930,460)"/>
+    <wire from="(930,460)" to="(1000,460)"/>
+    <wire from="(930,760)" to="(930,790)"/>
+    <wire from="(930,760)" to="(940,760)"/>
+    <wire from="(940,320)" to="(1000,320)"/>
+    <wire from="(940,320)" to="(940,330)"/>
+    <wire from="(940,340)" to="(940,390)"/>
+    <wire from="(940,390)" to="(1000,390)"/>
+    <wire from="(950,120)" to="(1010,120)"/>
+    <wire from="(950,120)" to="(950,190)"/>
+    <wire from="(950,190)" to="(1010,190)"/>
+    <wire from="(950,190)" to="(950,270)"/>
+    <wire from="(950,270)" to="(1010,270)"/>
+    <wire from="(950,270)" to="(950,340)"/>
+    <wire from="(950,340)" to="(1010,340)"/>
+    <wire from="(950,340)" to="(950,410)"/>
+    <wire from="(950,410)" to="(1010,410)"/>
+    <wire from="(950,410)" to="(950,480)"/>
+    <wire from="(950,480)" to="(1010,480)"/>
+    <wire from="(950,480)" to="(950,570)"/>
+    <wire from="(950,570)" to="(1010,570)"/>
+    <wire from="(950,570)" to="(950,580)"/>
+    <wire from="(950,580)" to="(950,640)"/>
+    <wire from="(950,640)" to="(1010,640)"/>
+    <wire from="(950,770)" to="(950,820)"/>
+    <wire from="(960,130)" to="(1020,130)"/>
+    <wire from="(960,130)" to="(960,200)"/>
+    <wire from="(960,200)" to="(1020,200)"/>
+    <wire from="(960,200)" to="(960,280)"/>
+    <wire from="(960,280)" to="(1020,280)"/>
+    <wire from="(960,280)" to="(960,350)"/>
+    <wire from="(960,350)" to="(1020,350)"/>
+    <wire from="(960,350)" to="(960,420)"/>
+    <wire from="(960,420)" to="(1020,420)"/>
+    <wire from="(960,420)" to="(960,490)"/>
+    <wire from="(960,490)" to="(1020,490)"/>
+    <wire from="(960,490)" to="(960,580)"/>
+    <wire from="(960,580)" to="(1020,580)"/>
+    <wire from="(960,580)" to="(960,610)"/>
+    <wire from="(960,610)" to="(960,650)"/>
+    <wire from="(960,650)" to="(1020,650)"/>
+    <wire from="(960,770)" to="(960,850)"/>
+    <wire from="(970,750)" to="(990,750)"/>
+    <wire from="(980,160)" to="(1000,160)"/>
+    <wire from="(980,160)" to="(980,240)"/>
+    <wire from="(980,240)" to="(1000,240)"/>
+    <wire from="(980,240)" to="(980,310)"/>
+    <wire from="(980,310)" to="(1000,310)"/>
+    <wire from="(980,310)" to="(980,380)"/>
+    <wire from="(980,380)" to="(1000,380)"/>
+    <wire from="(980,380)" to="(980,450)"/>
+    <wire from="(980,450)" to="(1000,450)"/>
+    <wire from="(980,450)" to="(980,540)"/>
+    <wire from="(980,540)" to="(1000,540)"/>
+    <wire from="(980,540)" to="(980,610)"/>
+    <wire from="(980,610)" to="(1000,610)"/>
+    <wire from="(980,90)" to="(1000,90)"/>
+    <wire from="(980,90)" to="(980,160)"/>
+    <wire from="(990,730)" to="(1010,730)"/>
+    <wire from="(990,730)" to="(990,750)"/>
+  </circuit>
+  <vhdl name="control">-- ════════════════════════════════════════════════════════════════════════════
+--  UNIDAD DE CONTROL (FSM TIPO MOORE) — MICROPROCESADOR BÁSICO DE 8 BITS
+-- ════════════════════════════════════════════════════════════════════════════
+--
+--  PROBLEMA:
+--    Implementar y extender la Unidad de Control síncrona de un procesador de
+--    8 bits mediante una Máquina de Estados Finitos (FSM) tipo Moore,
+--    documentando las últimas instrucciones agregadas (opcodes 48..4B, 72, 73,
+--    84..86), la transferencia MOV R1 ← R0 (opcode 4B) en el estado S25 y los
+--    saltos condicionales inversos JNZ, JNC y JNS (opcodes 84, 85 y 86), que
+--    reutilizan el estado S14 y por tanto no agregan estados nuevos.
+--
+--  FUNDAMENTOS TEÓRICOS:
+--    1. Modelo de Moore: Las salidas de control dependen exclusivamente del
+--       estado presente:
+--         Salidas = f(edo_pre)
+--       Mientras que la transición de estado depende del estado presente y
+--       de las entradas de condición:
+--         edo_sig = g(edo_pre, CO, Flags)
+--    2. Temporización RTL (Register-Transfer Level): Cada estado dura 1 ciclo
+--       de reloj (T_clk). Las señales activadas durante el estado N se
+--       capturan en el flanco de subida (↑) que cierra N y surten efecto en N+1.
+--    3. Exclusión mutua en el bus de datos: Nunca deben activarse de forma
+--       simultánea SalAlu = '1' y oe = '0' para evitar contención eléctrica
+--       (dos emisores escribiendo sobre BusDatos).
+--    4. Búsqueda (fetch) dividida en dos estados: leer el opcode y avanzar el
+--       PC es UNA sola operación lógica, repartida en S01 (RI ← M(PC)) y
+--       S02 (PC ← PC + 1). Según la explicación del profesor, se separa en
+--       dos pasos para que el cambio del PC no afecte a la lectura que lo usa
+--       como dirección. Por eso toda instrucción gasta 2 ciclos de reloj en
+--       la búsqueda (S01 + S02) antes de sus estados de ejecución.
+--
+--  DESGLOSE PASO A PASO:
+--    • [0] Librerías / Dependencias: Carga de tipos lógicos estándar IEEE.
+--    • [1] Entidad: Interfaz de reloj, reset, banderas, opcode y líneas de
+--          control hacia la ruta de datos (PC, memoria, HL, RI, BR y ALU).
+--    • [2] Declaraciones y Tipos: Definición enumerada de estados S00..S25.
+--    • [3] Proceso 1 (Secuencial): Registro de estado síncrono con reset.
+--    • [4] Proceso 2 (Combinacional): Decodificación de opcodes y saltos.
+--    • [5] Proceso 3 (Combinacional): Generación de microórdenes Moore.
+--
+-- ════════════════════════════════════════════════════════════════════════════
+--  CONVENCIONES DE HARDWARE Y REGLAS DE DISEÑO
+-- ════════════════════════════════════════════════════════════════════════════
+--   • Polaridad: cs, oe activos en '0' | we activo en '1' |
+--                el resto de señales son activas en '1'.
+--   • Lectura de memoria  : cs &lt;= '0'; oe &lt;= '0';
+--   • Escritura en memoria: cs &lt;= '0'; we &lt;= '1';  (oe permanece en '1')
+--   • Avance del PC       : Un pulso Ipc por cada byte de instrucción
+--                           (S02 para opcode, S04 para L, S06 para H, S13 dato).
+--   • Codificación de registros:
+--       R0 = "000" | R1 = "001" | R2 = "010"
+--     La mayoría de operaciones escriben en R1; las excepciones son:
+--       - MOV R0 ← R1 (S10) y LOAD R0 (S23) → escriben en R0 ("000").
+--       - MOV R2 ← R1 (S20)                 → escribe en R2 ("010").
+--     Estados que NO escriben ningún registro (wr = '0'):
+--       - CMP / SUB sin guardar (S22), STORE (S08, S24), salto (S14),
+--         FIN (S11) y los estados de búsqueda / lectura de dirección
+--         (S00 a S06).
+--
+-- ════════════════════════════════════════════════════════════════════════════
+--  MAPA RÁPIDO DE OPCODES (CO → SECUENCIA DE ESTADOS)
+-- ════════════════════════════════════════════════════════════════════════════
+--   • 1 Byte (ciclo: S01 → S02 → Sxx → S01):
+--       40 : NOT R1          (S15)  R1 ← ¬R1                  [LF = 1]
+--       41 : AND             (S16)  R1 ← R0 ∧ R1              [LF = 1]
+--       42 : DEC R1          (S17)  R1 ← R1 - 1               [LF = 1]
+--       43 : INC R1          (S18)  R1 ← R1 + 1               [LF = 1]
+--       44 : SUB             (S19)  R1 ← R0 - R1              [LF = 1]
+--       45 : ADD             (S09)  R1 ← R0 + R1              [LF = 1]
+--       46 : MOV R0 ← R1     (S10)  R0 ← R1                   [LF = 0]
+--       48 : MOV R2 ← R1     (S20)  R2 ← R1                   [LF = 0]
+--       49 : OR              (S21)  R1 ← R0 ∨ R1              [LF = 1]
+--       4A : CMP (SUB s/reg) (S22)  Flags ← f(R0 - R1)        [LF = 1, sin wr]
+--       4B : MOV R1 ← R0     (S25)  R1 ← R0                   [LF = 0]
+--       FF : FIN             (S11)  Detiene ejecución (bucle en S11)
+--
+--   • 2 Bytes (ciclo: S01 → S02 → S12 → S13 → S01):
+--       47 : MOVI            (S12, S13)  R1 ← M(PC); PC ← PC + 1
+--
+--   • 3 Bytes (ciclo: S01 → S02 → S03..S06 → Sxx → S01):
+--       70 : LOAD R1         (S07)  R1 ← M(HL)
+--       71 : STORE R1        (S08)  M(HL) ← R1
+--       72 : LOAD R0         (S23)  R0 ← M(HL)
+--       73 : STORE R0        (S24)  M(HL) ← R0
+--       80 : JMP             (S14)  PC ← HL (salto incondicional)
+--       81 : JZ              (S14 si Flags(0) = '1', sino S01)
+--       82 : JC              (S14 si Flags(1) = '1', sino S01)
+--       83 : JS              (S14 si Flags(2) = '1', sino S01)
+--       84 : JNZ             (S14 si Flags(0) = '0', sino S01)  salta si Z = 0
+--       85 : JNC             (S14 si Flags(1) = '0', sino S01)  salta si C = 0
+--       86 : JNS             (S14 si Flags(2) = '0', sino S01)  salta si S = 0
+--       (saltos condicionales con condición falsa: S06 → S01, sin pasar por S14)
+--
+-- ════════════════════════════════════════════════════════════════════════════
+--  TABLA DE OPERACIONES DE LA ALU (SEÑAL ope DE 3 BITS)
+-- ════════════════════════════════════════════════════════════════════════════
+--   000 : A (paso directo)   | 001 : A ∨ B (OR, S21)   | 010 : A ∧ B (AND)
+--   011 : ¬A (NOT)           | 100 : A - 1 (DEC)       | 101 : A + B (ADD)
+--   110 : A - B (SUB / CMP)  | 111 : A + 1 (INC)
+--   Nota: Los 8 códigos de 3 bits están ocupados.
+-- ════════════════════════════════════════════════════════════════════════════
+
+
+-- ════════════════════════════════════════════════════════════════════════════
+-- [0] LIBRERÍAS / DEPENDENCIAS
+-- ════════════════════════════════════════════════════════════════════════════
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;           -- Tipos lógicos estándar (std_logic, std_logic_vector)
+USE ieee.numeric_std.ALL;              -- Aritmética con signo y sin signo (disponible)
+
+
+-- ════════════════════════════════════════════════════════════════════════════
+-- [1] ENTIDAD / INTERFAZ DE LA UNIDAD DE CONTROL
+-- ════════════════════════════════════════════════════════════════════════════
+ENTITY control IS
+  PORT (
+    -- ------------------------------------------------------------------------
+    -- 1.1 Reloj y Reinicio
+    -- ------------------------------------------------------------------------
+    clk : IN std_logic;                -- Reloj maestro: transiciones en flanco de subida
+    rst : IN std_logic;                -- Reset asíncrono activo en '1': fuerza estado S00
+
+    -- ------------------------------------------------------------------------
+    -- 1.2 Entradas de Estado del Procesador
+    -- ------------------------------------------------------------------------
+    Flags : IN std_logic_vector (7 DOWNTO 0); -- Banderas ALU: bit 0=Z, bit 1=C, bit 2=S
+    CO    : IN std_logic_vector (7 DOWNTO 0); -- Código de Operación desde Registro RI
+
+    -- ------------------------------------------------------------------------
+    -- 1.3 Contador de Programa (PC) y Direccionamiento
+    -- ------------------------------------------------------------------------
+    clear  : OUT std_logic;            -- Limpia registros de la ruta de datos (solo S00)
+    Lpc    : OUT std_logic;            -- Carga paralela del PC: PC ← HL
+    Ipc    : OUT std_logic;            -- Incremento del PC: PC ← PC + 1
+    SelDir : OUT std_logic;            -- Multiplexor direcciones: '0' = PC, '1' = par HL
+
+    -- ------------------------------------------------------------------------
+    -- 1.4 Control de Memoria RAM/ROM
+    -- ------------------------------------------------------------------------
+    inicia : OUT std_logic;            -- Señal de inicialización del sistema (S00)
+    cs     : OUT std_logic;            -- Chip Select de memoria (activo en bajo: '0')
+    oe     : OUT std_logic;            -- Output Enable hacia bus de datos (activo en '0')
+    we     : OUT std_logic;            -- Write Enable para escritura en RAM (activo en '1')
+
+    -- ------------------------------------------------------------------------
+    -- 1.5 Registros Auxiliares H, L y Registro de Instrucción (RI)
+    -- ------------------------------------------------------------------------
+    LH  : OUT std_logic;               -- Habilita carga del byte alto de dirección H
+    LL  : OUT std_logic;               -- Habilita carga del byte bajo de dirección L
+    Lri : OUT std_logic;               -- Habilita carga del Registro de Instrucción (RI)
+
+    -- ------------------------------------------------------------------------
+    -- 1.6 Banco de Registros (R0, R1, R2)
+    -- ------------------------------------------------------------------------
+    SelRegW  : OUT std_logic_vector (2 DOWNTO 0); -- Selector de registro destino (escritura)
+    SelRegRA : OUT std_logic_vector (2 DOWNTO 0); -- Selector de registro fuente puerto A
+    SelRegRB : OUT std_logic_vector (2 DOWNTO 0); -- Selector de registro fuente puerto B
+    wr       : OUT std_logic;                     -- Habilita escritura en registro SelRegW
+
+    -- ------------------------------------------------------------------------
+    -- 1.7 Unidad Aritmético-Lógica (ALU) y Banderas
+    -- ------------------------------------------------------------------------
+    ope    : OUT std_logic_vector (2 DOWNTO 0); -- Código de operación de la ALU
+    SalAlu : OUT std_logic;                     -- Habilita salida de ALU hacia BusDatos
+    LF     : OUT std_logic;                     -- Load Flags: actualiza banderas Z, C, S
+
+    -- ------------------------------------------------------------------------
+    -- 1.8 Supervisión y Depuración
+    -- ------------------------------------------------------------------------
+    fin      : OUT std_logic;                    -- '1' indica ejecución detenida (estado S11)
+    idEstado : OUT std_logic_vector (4 DOWNTO 0) -- Identificador binario del estado (0..31)
+  );
+END ENTITY control;
+
+
+-- ════════════════════════════════════════════════════════════════════════════
+-- [2] ARQUITECTURA: DECLARACIONES Y DEFINICIÓN DE ESTADOS
+-- ════════════════════════════════════════════════════════════════════════════
+ARCHITECTURE una OF control IS
+
+  -- 2.1 Conjunto de estados de la FSM (26 estados válidos: S00 a S25):
+  --     • S00         : Reinicio / limpieza inicial
+  --     • S01 - S02   : Búsqueda (Fetch) y decodificación de opcode
+  --                     (una sola operación dividida en dos estados)
+  --     • S03 - S06   : Lectura de dirección de 16 bits (L y H)
+  --     • S07 - S08   : Memoria con R1 (S07: LOAD R1, S08: STORE R1)
+  --     • S09, S15-S19: Operaciones ALU clásicas sobre R1
+  --     • S10, S12-S13: Transferencia R0 ← R1 (S10) y carga inmediata MOVI (S12-S13)
+  --     • S11         : Paro del procesador (FIN)
+  --     • S14         : Ejecución de salto (PC ← HL)
+  --     • S20         : MOV R2 ← R1     (opcode 48)
+  --     • S21         : OR R1 ← R0 ∨ R1 (opcode 49)
+  --     • S22         : CMP R0 - R1     (opcode 4A, actualiza banderas sin guardar)
+  --     • S23         : LOAD R0 ← M(HL) (opcode 72)
+  --     • S24         : STORE M(HL) ← R0(opcode 73)
+  --     • S25         : MOV R1 ← R0     (opcode 4B)
+  TYPE ESTADOS IS (
+    S00, S01, S02, S03, S04, S05, S06, S07,
+    S08, S09, S10, S11, S12, S13, S14, S15,
+    S16, S17, S18, S19, S20, S21, S22, S23,
+    S24, S25
+  );
+
+  -- 2.2 Señales internas de estado presente (flip-flops) y estado siguiente
+  SIGNAL edo_pre, edo_sig : ESTADOS;
+
+BEGIN
+
+  -- ══════════════════════════════════════════════════════════════════════════
+  -- [3] PROCESO 1: REGISTRO DE ESTADO (LÓGICA SECUENCIAL)
+  --     Propósito         : Almacenar el estado presente de la FSM.
+  --     Lista sensitiva   : PROCESS(clk, rst)
+  --     Comportamiento    : Reset asíncrono activo en alto (rst = '1' → S00);
+  --                         actualización síncrona en flanco de subida de clk.
+  -- ══════════════════════════════════════════════════════════════════════════
+  PROCESS (clk, rst)
+  BEGIN
+    IF (rst = '1') THEN
+      edo_pre &lt;= S00;                  -- Reinicio inmediato al estado S00
+    ELSIF (clk'EVENT AND clk = '1') THEN
+      edo_pre &lt;= edo_sig;              -- Transición al siguiente estado calculado
+    END IF;
+  END PROCESS;
+
+
+  -- ══════════════════════════════════════════════════════════════════════════
+  -- [4] PROCESO 2: LÓGICA DE ESTADO SIGUIENTE (COMBINACIONAL)
+  --     Propósito         : Determinar edo_sig según el estado actual y entradas.
+  --     Lista sensitiva   : PROCESS(edo_pre, CO, Flags)
+  --     Nota              : Flags se incluye en la lista sensitiva para evaluar
+  --                         los saltos condicionales (JZ, JC, JS y sus inversos
+  --                         JNZ, JNC, JNS) en S06.
+  -- ══════════════════════════════════════════════════════════════════════════
+  PROCESS (edo_pre, CO, Flags)
+  BEGIN
+    -- Valor por defecto: retiene el estado actual para evitar latches
+    edo_sig &lt;= edo_pre;
+
+    CASE (edo_pre) IS
+
+      -- ======================================================================
+      -- 4.1 Arranque y Búsqueda de Instrucción (Fetch)
+      --     La búsqueda es una sola operación dividida en dos estados:
+      --     S01 lee el opcode y S02 avanza el PC (ver fundamento 4).
+      -- ======================================================================
+      WHEN S00 =&gt;                      -- Reinicio → inicia ciclo de búsqueda
+        edo_sig &lt;= S01;
+
+      WHEN S01 =&gt;                      -- Búsqueda (1/2): RI ← M(PC)
+        edo_sig &lt;= S02;
+
+      -- ======================================================================
+      -- 4.2 Decodificación del Código de Operación (S02)
+      --     En S02 el registro RI ya contiene el opcode válido y se activa
+      --     Ipc para que al iniciar S03 o S12 el PC apunte al operando.
+      -- ======================================================================
+      WHEN S02 =&gt;
+        -- Instrucciones de 3 bytes (Opcode + L + H): LOAD, STORE y Saltos
+        IF (CO = x"70") OR (CO = x"71") OR (CO = x"72") OR (CO = x"73") OR
+           (CO = x"80") OR (CO = x"81") OR (CO = x"82") OR (CO = x"83") OR
+           (CO = x"84") OR (CO = x"85") OR (CO = x"86") THEN
+          edo_sig &lt;= S03;
+
+        -- Instrucciones de 1 y 2 bytes
+        ELSIF CO = x"40" THEN          -- NOT R1 (R1 ← ¬R1)
+          edo_sig &lt;= S15;
+        ELSIF CO = x"41" THEN          -- AND (R1 ← R0 ∧ R1)
+          edo_sig &lt;= S16;
+        ELSIF CO = x"42" THEN          -- DEC R1 (R1 ← R1 - 1)
+          edo_sig &lt;= S17;
+        ELSIF CO = x"43" THEN          -- INC R1 (R1 ← R1 + 1)
+          edo_sig &lt;= S18;
+        ELSIF CO = x"44" THEN          -- SUB (R1 ← R0 - R1)
+          edo_sig &lt;= S19;
+        ELSIF CO = x"45" THEN          -- ADD (R1 ← R0 + R1)
+          edo_sig &lt;= S09;
+        ELSIF CO = x"46" THEN          -- MOV R0 ← R1 (1 byte)
+          edo_sig &lt;= S10;
+        ELSIF CO = x"47" THEN          -- MOVI R1 ← dato (2 bytes: opcode + inmediato)
+          edo_sig &lt;= S12;
+        ELSIF CO = x"48" THEN          -- MOV R2 ← R1 (1 byte)
+          edo_sig &lt;= S20;
+        ELSIF CO = x"49" THEN          -- OR (R1 ← R0 ∨ R1, 1 byte)
+          edo_sig &lt;= S21;
+        ELSIF CO = x"4A" THEN          -- CMP: resta R0 - R1 solo para actualizar banderas
+          edo_sig &lt;= S22;
+        ELSIF CO = x"4B" THEN          -- MOV R1 ← R0 (1 byte)
+          edo_sig &lt;= S25;
+        ELSIF CO = x"FF" THEN          -- FIN: detiene el procesador
+          edo_sig &lt;= S11;
+        ELSE                           -- Opcode no reconocido: NOP (solo la búsqueda
+          edo_sig &lt;= S01;              -- S01 + S02 = 2 ciclos de reloj; consume 1 byte)
+        END IF;
+
+      -- ======================================================================
+      -- 4.3 Lectura de Dirección de 16 bits HL (Instrucciones de 3 Bytes)
+      --     S03: L ← M(PC) | S04: PC ← PC + 1 | S05: H ← M(PC) | S06: PC ← PC + 1
+      -- ======================================================================
+      WHEN S03 =&gt;
+        edo_sig &lt;= S04;
+
+      WHEN S04 =&gt;
+        edo_sig &lt;= S05;
+
+      WHEN S05 =&gt;
+        edo_sig &lt;= S06;
+
+      -- Segundo punto de bifurcación (solo se alcanza con los 11 opcodes de 3 bytes).
+      -- Los saltos directos (JZ, JC, JS) saltan con la bandera en '1' y los
+      -- inversos (JNZ, JNC, JNS) saltan con la bandera en '0'; ambos grupos
+      -- comparten el estado de ejecución S14 (PC ← HL).
+      WHEN S06 =&gt;
+        IF CO = x"70" THEN             -- LOAD R1 (R1 ← M(HL))
+          edo_sig &lt;= S07;
+        ELSIF CO = x"71" THEN          -- STORE R1 (M(HL) ← R1)
+          edo_sig &lt;= S08;
+        ELSIF CO = x"72" THEN          -- LOAD R0 (R0 ← M(HL))
+          edo_sig &lt;= S23;
+        ELSIF CO = x"73" THEN          -- STORE R0 (M(HL) ← R0)
+          edo_sig &lt;= S24;
+        ELSIF CO = x"80" THEN          -- JMP (salto incondicional: PC ← HL)
+          edo_sig &lt;= S14;
+        ELSIF CO = x"81" AND Flags(0) = '1' THEN
+          edo_sig &lt;= S14;              -- JZ cumple condición (Z = 1) → salta
+        ELSIF CO = x"81" AND Flags(0) = '0' THEN
+          edo_sig &lt;= S01;              -- JZ no cumple (Z = 0) → siguiente instrucción
+        ELSIF CO = x"82" AND Flags(1) = '1' THEN
+          edo_sig &lt;= S14;              -- JC cumple condición (C = 1) → salta
+        ELSIF CO = x"82" AND Flags(1) = '0' THEN
+          edo_sig &lt;= S01;              -- JC no cumple (C = 0) → siguiente instrucción
+        ELSIF CO = x"83" AND Flags(2) = '1' THEN
+          edo_sig &lt;= S14;              -- JS cumple condición (S = 1) → salta
+        ELSIF CO = x"83" AND Flags(2) = '0' THEN
+          edo_sig &lt;= S01;              -- JS no cumple (S = 0) → siguiente instrucción
+        ELSIF CO = x"84" AND Flags(0) = '0' THEN
+          edo_sig &lt;= S14;              -- JNZ cumple condición (Z = 0) → salta
+        ELSIF CO = x"84" AND Flags(0) = '1' THEN
+          edo_sig &lt;= S01;              -- JNZ no cumple (Z = 1) → siguiente instrucción
+        ELSIF CO = x"85" AND Flags(1) = '0' THEN
+          edo_sig &lt;= S14;              -- JNC cumple condición (C = 0) → salta
+        ELSIF CO = x"85" AND Flags(1) = '1' THEN
+          edo_sig &lt;= S01;              -- JNC no cumple (C = 1) → siguiente instrucción
+        ELSIF CO = x"86" AND Flags(2) = '0' THEN
+          edo_sig &lt;= S14;              -- JNS cumple condición (S = 0) → salta
+        ELSIF CO = x"86" AND Flags(2) = '1' THEN
+          edo_sig &lt;= S01;              -- JNS no cumple (S = 1) → siguiente instrucción
+        END IF;
+
+      -- ======================================================================
+      -- 4.4 Ejecución y Retorno a Búsqueda (S01)
+      -- ======================================================================
+      WHEN S07 =&gt;                      -- Fin de LOAD R1 (x"70")
+        edo_sig &lt;= S01;
+      WHEN S08 =&gt;                      -- Fin de STORE R1 (x"71")
+        edo_sig &lt;= S01;
+      WHEN S09 =&gt;                      -- Fin de ADD (x"45")
+        edo_sig &lt;= S01;
+      WHEN S10 =&gt;                      -- Fin de MOV R0 ← R1 (x"46")
+        edo_sig &lt;= S01;
+      WHEN S11 =&gt;                      -- FIN (x"FF"): permanece detenido hasta rst = '1'
+        edo_sig &lt;= S11;
+      WHEN S12 =&gt;                      -- MOVI (x"47"): dato leído → avanza PC en S13
+        edo_sig &lt;= S13;
+      WHEN S13 =&gt;                      -- Fin de MOVI (x"47")
+        edo_sig &lt;= S01;
+      WHEN S14 =&gt;                      -- Fin de salto efectivo (x"80"..x"83" y x"84"..x"86")
+        edo_sig &lt;= S01;
+      WHEN S15 =&gt;                      -- Fin de NOT R1 (x"40")
+        edo_sig &lt;= S01;
+      WHEN S16 =&gt;                      -- Fin de AND (x"41")
+        edo_sig &lt;= S01;
+      WHEN S17 =&gt;                      -- Fin de DEC R1 (x"42")
+        edo_sig &lt;= S01;
+      WHEN S18 =&gt;                      -- Fin de INC R1 (x"43")
+        edo_sig &lt;= S01;
+      WHEN S19 =&gt;                      -- Fin de SUB (x"44")
+        edo_sig &lt;= S01;
+      WHEN S20 =&gt;                      -- Fin de MOV R2 ← R1 (x"48")
+        edo_sig &lt;= S01;
+      WHEN S21 =&gt;                      -- Fin de OR (x"49")
+        edo_sig &lt;= S01;
+      WHEN S22 =&gt;                      -- Fin de CMP / SUB sin guardar (x"4A")
+        edo_sig &lt;= S01;
+      WHEN S23 =&gt;                      -- Fin de LOAD R0 (x"72")
+        edo_sig &lt;= S01;
+      WHEN S24 =&gt;                      -- Fin de STORE R0 (x"73")
+        edo_sig &lt;= S01;
+      WHEN S25 =&gt;                      -- Fin de MOV R1 ← R0 (x"4B")
+        edo_sig &lt;= S01;
+
+      -- Protección ante estado inválido: reinicia la FSM de forma segura
+      WHEN OTHERS =&gt;
+        edo_sig &lt;= S00;
+
+    END CASE;
+  END PROCESS;
+
+
+  -- ══════════════════════════════════════════════════════════════════════════
+  -- [5] PROCESO 3: LÓGICA DE SALIDAS MOORE (COMBINACIONAL)
+  --     Propósito         : Activar las microórdenes correspondientes a edo_pre.
+  --     Lista sensitiva   : PROCESS(edo_pre)
+  --     Nota              : Al ser una FSM de Moore pura, ninguna salida
+  --                         depende directamente de CO ni de Flags.
+  -- ══════════════════════════════════════════════════════════════════════════
+  PROCESS (edo_pre)
+  BEGIN
+    -- ------------------------------------------------------------------------
+    -- 5.1 Valores por Defecto (todas las señales en estado inactivo)
+    -- ------------------------------------------------------------------------
+    idEstado &lt;= "00000";
+    clear    &lt;= '0';
+    Lpc      &lt;= '0';
+    Ipc      &lt;= '0';
+    SelDir   &lt;= '0';                   -- '0' = memoria direccionada por PC
+    inicia   &lt;= '0';
+    cs       &lt;= '1';                   -- Memoria deshabilitada (activa en '0')
+    oe       &lt;= '1';                   -- Bus de salida de memoria en alta impedancia
+    we       &lt;= '0';                   -- Escritura en memoria deshabilitada
+    LH       &lt;= '0';
+    LL       &lt;= '0';
+    Lri      &lt;= '0';
+    SelRegW  &lt;= "000";
+    SelRegRA &lt;= "000";
+    SelRegRB &lt;= "000";
+    wr       &lt;= '0';
+    ope      &lt;= "000";
+    SalAlu   &lt;= '0';                   -- Buffer de salida de ALU en alta impedancia
+    LF       &lt;= '0';
+    fin      &lt;= '0';
+
+    CASE (edo_pre) IS
+
+      -- ======================================================================
+      -- 5.2 Microórdenes por Estado
+      -- ======================================================================
+
+      -- ---------------- Reinicio (S00) ----------------
+      WHEN S00 =&gt;                      -- Limpieza general de la ruta de datos
+        idEstado &lt;= "00000";           -- id = 0
+        clear    &lt;= '1';
+        inicia   &lt;= '1';
+
+      -- ---------------- Búsqueda de Opcode (S01 - S02) ----------------
+      --     Una sola operación (leer opcode + avanzar PC) dividida en dos
+      --     estados para que el cambio del PC no afecte a la lectura.
+      WHEN S01 =&gt;                      -- Búsqueda (1/2): RI ← M(PC)
+        idEstado &lt;= "00001";           -- id = 1
+        cs       &lt;= '0';
+        oe       &lt;= '0';               -- Memoria coloca opcode en BusDatos
+        Lri      &lt;= '1';               -- RI captura el opcode
+
+      WHEN S02 =&gt;                      -- Búsqueda (2/2): PC ← PC + 1
+        idEstado &lt;= "00010";           -- id = 2
+        Ipc      &lt;= '1';
+
+      -- ---------------- Lectura de Dirección HL (S03 - S06) ----------------
+      WHEN S03 =&gt;                      -- L ← M(PC) (byte bajo de dirección)
+        idEstado &lt;= "00011";           -- id = 3
+        cs       &lt;= '0';
+        oe       &lt;= '0';
+        LL       &lt;= '1';
+
+      WHEN S04 =&gt;                      -- PC ← PC + 1
+        idEstado &lt;= "00100";           -- id = 4
+        Ipc      &lt;= '1';
+
+      WHEN S05 =&gt;                      -- H ← M(PC) (byte alto de dirección)
+        idEstado &lt;= "00101";           -- id = 5
+        cs       &lt;= '0';
+        oe       &lt;= '0';
+        LH       &lt;= '1';
+
+      WHEN S06 =&gt;                      -- PC ← PC + 1 (apunta a siguiente instrucción)
+        idEstado &lt;= "00110";           -- id = 6
+        Ipc      &lt;= '1';
+
+      -- ---------------- Memoria con R1 (S07 - S08) ----------------
+      WHEN S07 =&gt;                      -- LOAD R1: R1 ← M(HL) (opcode 70)
+        idEstado &lt;= "00111";           -- id = 7
+        SelDir   &lt;= '1';               -- Selecciona par HL como dirección
+        cs       &lt;= '0';
+        oe       &lt;= '0';               -- Memoria entrega dato en BusDatos
+        SelRegW  &lt;= "001";             -- Destino: R1
+        wr       &lt;= '1';               -- No modifica banderas (LF = '0')
+
+      WHEN S08 =&gt;                      -- STORE R1: M(HL) ← R1 (opcode 71)
+        idEstado &lt;= "01000";           -- id = 8
+        SelDir   &lt;= '1';               -- Selecciona par HL como dirección
+        cs       &lt;= '0';
+        we       &lt;= '1';               -- Habilita escritura en RAM (oe = '1')
+        SelRegRA &lt;= "001";             -- Puerto A lee R1
+        ope      &lt;= "000";             -- ALU deja pasar A sin cambios
+        SalAlu   &lt;= '1';               -- ALU coloca R1 en BusDatos
+
+      -- ---------------- ALU y Transferencia Clásicas (S09 - S10) ----------------
+      WHEN S09 =&gt;                      -- ADD: R1 ← R0 + R1 (opcode 45)
+        idEstado &lt;= "01001";           -- id = 9
+        SelRegW  &lt;= "001";             -- Destino: R1
+        wr       &lt;= '1';
+        SelRegRA &lt;= "000";             -- A = R0
+        SelRegRB &lt;= "001";             -- B = R1
+        ope      &lt;= "101";             -- Suma (A + B)
+        SalAlu   &lt;= '1';
+        LF       &lt;= '1';               -- Actualiza banderas Z, C, S
+
+      WHEN S10 =&gt;                      -- MOV R0 ← R1 (opcode 46)
+        idEstado &lt;= "01010";           -- id = 10
+        SelRegW  &lt;= "000";             -- Destino: R0
+        wr       &lt;= '1';
+        SelRegRA &lt;= "001";             -- A = R1
+        ope      &lt;= "000";             -- Paso directo (A)
+        SalAlu   &lt;= '1';               -- No modifica banderas (LF = '0')
+
+      -- ---------------- Detención (S11) ----------------
+      WHEN S11 =&gt;                      -- FIN (opcode FF)
+        idEstado &lt;= "01011";           -- id = 11
+        fin      &lt;= '1';
+
+      -- ---------------- Carga Inmediata (S12 - S13) ----------------
+      WHEN S12 =&gt;                      -- MOVI parte 1: R1 ← M(PC) (opcode 47)
+        idEstado &lt;= "01100";           -- id = 12
+        cs       &lt;= '0';
+        oe       &lt;= '0';               -- Lee operando inmediato apuntado por PC
+        SelRegW  &lt;= "001";             -- Destino: R1
+        wr       &lt;= '1';
+
+      WHEN S13 =&gt;                      -- MOVI parte 2: PC ← PC + 1
+        idEstado &lt;= "01101";           -- id = 13
+        Ipc      &lt;= '1';
+
+      -- ---------------- Salto (S14) ----------------
+      WHEN S14 =&gt;                      -- JMP / JZ / JC / JS / JNZ / JNC / JNS efectivo: PC ← HL
+        idEstado &lt;= "01110";           -- id = 14
+        Lpc      &lt;= '1';
+
+      -- ---------------- Operaciones ALU Adicionales (S15 - S19) ----------------
+      WHEN S15 =&gt;                      -- NOT R1: R1 ← ¬R1 (opcode 40)
+        idEstado &lt;= "01111";           -- id = 15
+        SelRegW  &lt;= "001";
+        wr       &lt;= '1';
+        SelRegRA &lt;= "001";             -- A = R1
+        ope      &lt;= "011";             -- Complemento a uno (¬A)
+        SalAlu   &lt;= '1';
+        LF       &lt;= '1';
+
+      WHEN S16 =&gt;                      -- AND: R1 ← R0 ∧ R1 (opcode 41)
+        idEstado &lt;= "10000";           -- id = 16
+        SelRegW  &lt;= "001";
+        wr       &lt;= '1';
+        SelRegRA &lt;= "000";             -- A = R0
+        SelRegRB &lt;= "001";             -- B = R1
+        ope      &lt;= "010";             -- Conjunción lógica (A ∧ B)
+        SalAlu   &lt;= '1';
+        LF       &lt;= '1';
+
+      WHEN S17 =&gt;                      -- DEC R1: R1 ← R1 - 1 (opcode 42)
+        idEstado &lt;= "10001";           -- id = 17
+        SelRegW  &lt;= "001";
+        wr       &lt;= '1';
+        SelRegRA &lt;= "001";             -- A = R1
+        ope      &lt;= "100";             -- Decremento (A - 1)
+        SalAlu   &lt;= '1';
+        LF       &lt;= '1';
+
+      WHEN S18 =&gt;                      -- INC R1: R1 ← R1 + 1 (opcode 43)
+        idEstado &lt;= "10010";           -- id = 18
+        SelRegW  &lt;= "001";
+        wr       &lt;= '1';
+        SelRegRA &lt;= "001";             -- A = R1
+        ope      &lt;= "111";             -- Incremento (A + 1)
+        SalAlu   &lt;= '1';
+        LF       &lt;= '1';
+
+      WHEN S19 =&gt;                      -- SUB: R1 ← R0 - R1 (opcode 44)
+        idEstado &lt;= "10011";           -- id = 19
+        SelRegW  &lt;= "001";
+        wr       &lt;= '1';
+        SelRegRA &lt;= "000";             -- A = R0
+        SelRegRB &lt;= "001";             -- B = R1
+        ope      &lt;= "110";             -- Resta (A - B)
+        SalAlu   &lt;= '1';
+        LF       &lt;= '1';
+
+      -- ---------------- Extensiones de Instrucciones (S20 - S25) ----------------
+      WHEN S20 =&gt;                      -- MOV R2 ← R1 (opcode 48)
+        idEstado &lt;= "10100";           -- id = 20
+        SelRegW  &lt;= "010";             -- Destino: R2 (único estado que escribe en R2)
+        wr       &lt;= '1';
+        SelRegRA &lt;= "001";             -- A = R1
+        ope      &lt;= "000";             -- Paso directo (A)
+        SalAlu   &lt;= '1';               -- Sin LF: conserva banderas
+
+      WHEN S21 =&gt;                      -- OR: R1 ← R0 ∨ R1 (opcode 49)
+        idEstado &lt;= "10101";           -- id = 21
+        SelRegW  &lt;= "001";             -- Destino: R1
+        wr       &lt;= '1';
+        SelRegRA &lt;= "000";             -- A = R0
+        SelRegRB &lt;= "001";             -- B = R1
+        ope      &lt;= "001";             -- Disyunción lógica (A ∨ B)
+        SalAlu   &lt;= '1';
+        LF       &lt;= '1';               -- Actualiza banderas Z, C, S
+
+      WHEN S22 =&gt;                      -- CMP / SUB sin guardar: Flags ← f(R0 - R1) (opcode 4A)
+        idEstado &lt;= "10110";           -- id = 22
+        SelRegRA &lt;= "000";             -- A = R0
+        SelRegRB &lt;= "001";             -- B = R1
+        ope      &lt;= "110";             -- Resta (A - B) para evaluar igualdad/signo/acarreo
+        LF       &lt;= '1';               -- Solo actualiza banderas (wr = '0', SalAlu = '0')
+
+      WHEN S23 =&gt;                      -- LOAD R0: R0 ← M(HL) (opcode 72)
+        idEstado &lt;= "10111";           -- id = 23
+        SelDir   &lt;= '1';               -- Selecciona par HL como dirección
+        cs       &lt;= '0';
+        oe       &lt;= '0';               -- Memoria coloca el dato en BusDatos
+        SelRegW  &lt;= "000";             -- Destino: R0
+        wr       &lt;= '1';               -- No modifica banderas (LF = '0')
+
+      WHEN S24 =&gt;                      -- STORE R0: M(HL) ← R0 (opcode 73)
+        idEstado &lt;= "11000";           -- id = 24
+        SelDir   &lt;= '1';               -- Selecciona par HL como dirección
+        cs       &lt;= '0';
+        we       &lt;= '1';               -- Habilita escritura en RAM (oe permanece en '1')
+        SelRegRA &lt;= "000";             -- Puerto A lee R0
+        ope      &lt;= "000";             -- ALU deja pasar A sin cambios
+        SalAlu   &lt;= '1';               -- ALU coloca R0 en BusDatos
+
+      WHEN S25 =&gt;                      -- MOV R1 ← R0 (opcode 4B)
+        idEstado &lt;= "11001";           -- id = 25
+        SelRegW  &lt;= "001";             -- Destino: R1
+        wr       &lt;= '1';               -- Habilita escritura en R1
+        SelRegRA &lt;= "000";             -- Puerto A lee R0
+        ope      &lt;= "000";             -- Paso directo (A)
+        SalAlu   &lt;= '1';               -- ALU coloca R0 en BusDatos (sin LF)
+
+      -- ---------------- Estado Ilegal ----------------
+      WHEN OTHERS =&gt;
+        idEstado &lt;= "11111";           -- id = 31 (código de error para edo_pre inválido)
+
+    END CASE;
+  END PROCESS;
+
+END ARCHITECTURE una;</vhdl>
+</project>

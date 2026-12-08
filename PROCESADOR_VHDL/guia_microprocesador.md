@@ -9,7 +9,7 @@ Este documento reúne y unifica todo lo visto hasta ahora:
 
 Está organizado así: primero cada parte del microprocesador por separado, luego las tablas de estados, el juego de instrucciones, el funcionamiento general unificado, el contraste entre fuentes y, al final, las guías para modificar instrucciones, opcodes y operaciones de la ALU.
 
-> **Actualización.** Esta versión incluye las instrucciones agregadas al `control.vhd` original: **MOV R2 ← R1** (`48h`, `S20`), **OR** (`49h`, `S21`, `ope="001"`), **CMP** (`4Ah`, `S22`), **LOAD R0** (`72h`, `S23`), **STORE R0** (`73h`, `S24`) y **MOV R1 ← R0** (`4Bh`, `S25`). Con ellas la FSM pasa de 20 a 26 estados (`S00` a `S25`) y el banco de registros usa R0, R1 y R2.
+> **Actualización.** Esta versión incluye las instrucciones agregadas al `control.vhd` original: **MOV R2 ← R1** (`48h`, `S20`), **OR** (`49h`, `S21`, `ope="001"`), **CMP** (`4Ah`, `S22`), **LOAD R0** (`72h`, `S23`), **STORE R0** (`73h`, `S24`) y **MOV R1 ← R0** (`4Bh`, `S25`). Con ellas la FSM pasa de 20 a 26 estados (`S00` a `S25`) y el banco de registros usa R0, R1 y R2. También incluye los saltos inversos **JNZ** (`84h`), **JNC** (`85h`) y **JNS** (`86h`), que saltan cuando la bandera vale 0 y reutilizan `S14`, por lo que no agregan estados.
 
 ---
 
@@ -318,9 +318,9 @@ Cada subsección describe una parte: qué hace, qué señales la gobiernan, en q
 
 | Bit        | Bandera      | Usada por |
 | ------------ | -------------- | ----------- |
-| `Flags(0)` | FZ (cero)    | JZ (81h)  |
-| `Flags(1)` | FC (acarreo) | JC (82h)  |
-| `Flags(2)` | FS (signo)   | JS (83h)  |
+| `Flags(0)` | FZ (cero)    | JZ (81h), JNZ (84h) |
+| `Flags(1)` | FC (acarreo) | JC (82h), JNC (85h) |
+| `Flags(2)` | FS (signo)   | JS (83h), JNS (86h) |
 
 - **Quién las actualiza (`LF=H`):** ADD (S09), NOT (S15), AND (S16), DEC (S17), INC (S18), SUB (S19), OR (S21), CMP (S22).
 - **Quién NO las actualiza:** LOAD (S07, S23), STORE (S08, S24), MOV (S10, S20, S25), MOVI (S12). Por tanto un valor recién cargado no puede probarse con un salto sin una operación de ALU intermedia.
@@ -358,7 +358,7 @@ El archivo `control_comentado.vhd` contiene los comentarios operativos. Esta tab
 Detalles del proceso 2:
 
 - **S02** es el decodificador central: es el único lugar donde un opcode se asocia a su camino de ejecución. Un opcode desconocido cae en el `else` y vuelve a S01 (NOP de 1 byte; S02 ya incrementó el PC; gasta solo los 2 ciclos de la búsqueda S01 + S02).
-- **S06** es el segundo bifurcador y decide el salto: `70 → S07`, `71 → S08`, `72 → S23`, `73 → S24`, `80 → S14`, y `81/82/83 → S14` solo si la bandera vale `'1'`; si vale `'0'` vuelve a S01. No tiene `else` final: si `CO` no coincidiera, se quedaría en S06 por el valor por defecto (no ocurre, porque solo se llega con esos ocho códigos).
+- **S06** es el segundo bifurcador y decide el salto: `70 → S07`, `71 → S08`, `72 → S23`, `73 → S24`, `80 → S14`, `81/82/83 → S14` solo si la bandera vale `'1'` (JZ, JC, JS) y `84/85/86 → S14` solo si la bandera vale `'0'` (JNZ, JNC, JNS); si la condición no se cumple vuelve a S01. No tiene `else` final: si `CO` no coincidiera, se quedaría en S06 por el valor por defecto (no ocurre, porque solo se llega con esos once códigos).
 
 ---
 
@@ -385,7 +385,7 @@ Solo se listan las salidas distintas de su valor por defecto. Los estados `S03` 
 | S11    | `01011`    | FIN0                 | Fin               | `fin=H`                                                            | S11                   |
 | S12    | `01100`    | MOVI0                | `R1 ← M(PC)`     | `cs'=L`, `oe'=L`, `SelRegW=001`, `wr=H`                            | S13                   |
 | S13    | `01101`    | MOVI1                | `PC ← PC + 1`    | `Ipc=H`                                                            | S01                   |
-| S14    | `01110`    | JMP/JZ/JC/JS (final) | `PC ← HL`        | `Lpc=H`                                                            | S01                   |
+| S14    | `01110`    | Saltos (final)   | `PC ← HL`        | `Lpc=H`                                                            | S01                   |
 | S15    | `01111`    | NOT0                 | `R1 ← not R1`    | ver 4.2                                                            | S01                   |
 | S16    | `10000`    | AND0                 | `R1 ← R0 and R1` | ver 4.2                                                            | S01                   |
 | S17    | `10001`    | DEC0                 | `R1 ← R1 − 1`   | ver 4.2                                                            | S01                   |
@@ -454,7 +454,7 @@ Todos tienen `wr=H` y `SalAlu=H`, excepto S22 (CMP), que solo carga banderas (`w
 | ---------------- | ------- | ------------------ | --------------------------------------------------------------- |
 | Sin operando   | 1     | `[opcode]`       | NOT, AND, OR, DEC, INC, SUB, ADD, CMP, MOV R0←R1, MOV R2←R1, MOV R1←R0, FIN |
 | Con inmediato  | 2     | `[opcode][dato]` | MOVI                                                          |
-| Con dirección | 3     | `[opcode][L][H]` | LOAD (R1 o R0), STORE (R1 o R0), JMP, JZ, JC, JS                                  |
+| Con dirección | 3     | `[opcode][L][H]` | LOAD (R1 o R0), STORE (R1 o R0), JMP, JZ, JC, JS, JNZ, JNC, JNS                                  |
 
 ### 5.2 Tabla de instrucciones
 
@@ -481,6 +481,9 @@ Todos tienen `wr=H` y `SalAlu=H`, excepto S22 (CMP), que solo carga banderas (`w
 | 81h  | JZ dir           | si FZ=1: `PC ← dirH dirL` | S03 a S06, S14 | 7 (6 si no salta) |
 | 82h  | JC dir           | si FC=1: `PC ← dirH dirL` | S03 a S06, S14 | 7 (6 si no salta) |
 | 83h  | JS dir           | si FS=1: `PC ← dirH dirL` | S03 a S06, S14 | 7 (6 si no salta) |
+| 84h  | JNZ dir          | si FZ=0: `PC ← dirH dirL` | S03 a S06, S14 | 7 (6 si no salta) |
+| 85h  | JNC dir          | si FC=0: `PC ← dirH dirL` | S03 a S06, S14 | 7 (6 si no salta) |
+| 86h  | JNS dir          | si FS=0: `PC ← dirH dirL` | S03 a S06, S14 | 7 (6 si no salta) |
 | FFh  | FIN              | Detiene el procesador      | S11            | 3 y se queda      |
 | otro | (NOP implícito) | No hace nada               | S02 → S01     | 2                 |
 
@@ -685,7 +688,7 @@ stateDiagram-v2
     S02 --> S25: CO = 4B
     S02 --> S11: CO = FF
     S02 --> S01: otro opcode (NOP)
-    S02 --> S03: CO = 70-73 u 80-83
+    S02 --> S03: CO = 70-73 u 80-86
 
     S12 --> S13
     S11 --> S11: FIN permanente
@@ -700,6 +703,8 @@ stateDiagram-v2
     S06 --> S14: CO = 80
     S06 --> S14: CO = 81, 82 u 83 con bandera = 1
     S06 --> S01: CO = 81, 82 u 83 con bandera = 0
+    S06 --> S14: CO = 84, 85 u 86 con bandera = 0
+    S06 --> S01: CO = 84, 85 u 86 con bandera = 1
 
     S07 --> S01
     S08 --> S01
@@ -783,7 +788,7 @@ Al arrancar, `rst` lleva la FSM a S00, que limpia la ruta de datos. Después la 
 | S14                         | `SelDir='1'` y `Lpc='1'`              | Solo `Lpc='1'`                                      |
 | `when others` (siguiente)   | → S01                                | → S00                                              |
 
-**Coinciden** (salvo lo agregado después, MOV R2, OR, CMP, LOAD R0, STORE R0 y MOV R1←R0): opcodes, formatos, códigos de `ope`, registros usados, estados compartidos S03 a S06, decisión del salto en S06, conteo de ciclos y los ejemplos de traza.
+**Coinciden** (salvo lo agregado después: MOV R2, OR, CMP, LOAD R0, STORE R0, MOV R1←R0, JNZ, JNC y JNS): opcodes, formatos, códigos de `ope`, registros usados, estados compartidos S03 a S06, decisión del salto en S06, conteo de ciclos y los ejemplos de traza.
 
 ### 7.2 Profesor frente a este código
 
@@ -957,9 +962,9 @@ En Logisim hay que ensanchar el pin `ope` de la ALU, el pin de salida de `contro
 El valor hexadecimal de cada opcode aparece **solo** en el proceso 2:
 
 - Instrucciones de 1 o 2 bytes: se edita `CO = x"40"` (u otro) en la rama correspondiente de S02.
-- Instrucciones de 3 bytes (70h, 71h, 80h a 83h): se edita **tanto** la lista de S02 (la condición que lleva a S03) **como** la rama de S06.
+- Instrucciones de 3 bytes (70h a 73h, 80h a 86h): se edita **tanto** la lista de S02 (la condición que lleva a S03) **como** la rama de S06.
 
-Antes de reasignar, comprueba que el nuevo valor no esté ya usado. Los opcodes libres incluyen, por ejemplo, `4Ch` a `4Fh`, `74h`, `75h`, `76h`, `84h` y `85h` (`48h` a `4Bh`, `72h` y `73h` ya están ocupados por MOV R2, OR, CMP, MOV R1←R0, LOAD R0 y STORE R0).
+Antes de reasignar, comprueba que el nuevo valor no esté ya usado. Los opcodes libres incluyen, por ejemplo, `4Ch` a `4Fh`, `74h`, `75h`, `76h`, `87h` y `88h` (`48h` a `4Bh`, `72h`, `73h` y `84h` a `86h` ya están ocupados por MOV R2, OR, CMP, MOV R1←R0, LOAD R0, STORE R0, JNZ, JNC y JNS).
 
 ### 9.7 Modificaciones relacionadas con H y L
 
@@ -1023,11 +1028,11 @@ when S27 =>            -- L <- R1 (via ALU, paso directo)
 
 No se activan `cs` ni `oe` (memoria sin emitir), por lo que no hay conflicto de bus. Combinado con INC o ADD permite recorrer vectores: incrementar un registro, copiarlo a L y hacer LOAD.
 
-**d) Salto indirecto JMP HL (opcode 84h).** Si HL ya contiene la dirección, no hace falta leerla de memoria:
+**d) Salto indirecto JMP HL (opcode 87h).** Si HL ya contiene la dirección, no hace falta leerla de memoria:
 
 ```vhdl
 -- Proceso 2, en S02:
-elsif CO = x"84" then
+elsif CO = x"87" then
   edo_sig <= S14;      -- S01, S02, S14: 3 ciclos (ahorra 4 frente a JMP)
 ```
 
@@ -1041,7 +1046,8 @@ Los opcodes `72h` y `73h` ya los usan LOAD R0 y STORE R0 (S23 y S24), por eso la
 -- Proceso 2, S02: agregar 75h y 76h a la condicion que lleva a S03:
 if (CO = x"70") or (CO = x"71") or (CO = x"72") or (CO = x"73") or
    (CO = x"75") or (CO = x"76") or
-   (CO = x"80") or (CO = x"81") or (CO = x"82") or (CO = x"83") then
+   (CO = x"80") or (CO = x"81") or (CO = x"82") or (CO = x"83") or
+   (CO = x"84") or (CO = x"85") or (CO = x"86") then
   edo_sig <= S03;
 
 -- Proceso 2: S04 deja de ser lineal
@@ -1062,13 +1068,13 @@ La instrucción pasa de 7 a 5 ciclos y de 3 a 2 bytes. Contabilidad del PC: el o
 Si la ALU y `FLAGS` producen un bit adicional:
 
 ```vhdl
--- Proceso 2, en S02: agregar 85h (JV) a la condicion que lleva a S03
-(CO = x"85") or
+-- Proceso 2, en S02: agregar 88h (JV) a la condicion que lleva a S03
+(CO = x"88") or
 
 -- Proceso 2, en S06: nueva rama
-elsif CO = x"85" and Flags(3) = '1' then
+elsif CO = x"88" and Flags(3) = '1' then
   edo_sig <= S14;      -- JV salta: overflow activo
-elsif CO = x"85" and Flags(3) = '0' then
+elsif CO = x"88" and Flags(3) = '0' then
   edo_sig <= S01;      -- JV no salta
 ```
 
@@ -1137,6 +1143,12 @@ when S2x =>
 | `Ipc`                           | salida     | alto               | Incrementa el PC                            |
 | `SelDir`                        | salida     | —                 | 0 = dirección del PC; 1 = dirección de HL |
 | `cs`                            | salida     | **bajo**           | Selección de la memoria                    |
+| `oe`                            | salida     | **bajo**           | Salida de la memoria hacia el bus           |
+| `we`                            | salida     | alto (a verificar) | Escritura en la memoria                     |
+| `Lri`                           | salida     | alto               | Carga el registro de instrucción           |
+| `LL`, `LH`                      | salida     | alto               | Cargan L y H desde el bus                   |
+| `SelRegW` (3 bits)              | salida     | —                 | Registro destino del BR                     |
+| `SelRegRA`, `SelRegRB` (3 bits) | salida     | —                 | Registros que salen por los puertos A y B   |
 | `wr`                            | salida     | alto               | Habilita la escritura en el BR              |
 | `ope` (3 bits)                  | salida     | —                 | Operación de la ALU                        |
 | `SalAlu`                        | salida     | alto               | Habilita el buffer de la ALU hacia el bus   |
