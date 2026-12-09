@@ -1,0 +1,183 @@
+LISTADO DEL PROGRAMA DE PRUEBA (RAM 256x8, formato Logisim v2.0 raw)
+Direccion | Bytes      | Instruccion
+------------------------------------------------------------------------
+
+== 1. TRANSFERENCIAS: MOVI, MOV R0<-R1, MOV R1<-R0 ==
+00h       | 47 A5      | MOVI R1,A5h
+02h       | 46         | MOV R0,R1      ; R0 = A5h
+03h       | 47 00      | MOVI R1,00h    ; borra R1 (limite inferior)
+05h       | 4B         | MOV R1,R0      ; R1 = A5h
+06h       | 46         | MOV R0,R1      ; R0 = valor obtenido A5h
+07h       | 47 A5      | MOVI R1,A5h    ; R1 = valor esperado
+09h       | 4A         | CMP            ; Z=1 si coinciden
+0Ah       | 84 FA 00   | JNZ FAh      ; JNZ fallo
+
+== 2. NOT, AND, OR, INC, DEC: casos normales y limites (00, FF, operandos solapados, vuelta de 00 a FF) ==
+0Dh       | 40         | NOT            ; R1 = not A5h = 5Ah
+0Eh       | 41         | AND            ; R1 = A5h and 5Ah = 00h
+0Fh       | 84 FB 00   | JNZ FBh      ; JNZ fallo      ; se esperaba Z=1
+12h       | 49         | OR             ; R1 = A5h or 00h = A5h
+13h       | 40         | NOT            ; R1 = not A5h = 5Ah
+14h       | 42         | DEC            ; R1 = 5Ah - 1 = 59h
+15h       | 49         | OR             ; R1 = A5h or 59h = FDh
+16h       | 46         | MOV R0,R1      ; R0 = valor obtenido FDh
+17h       | 47 FD      | MOVI R1,FDh    ; R1 = valor esperado
+19h       | 4A         | CMP            ; Z=1 si coinciden
+1Ah       | 84 FB 00   | JNZ FBh      ; JNZ fallo
+1Dh       | 40         | NOT            ; R1 = not FDh = 02h
+1Eh       | 49         | OR             ; R1 = FDh or 02h = FFh
+1Fh       | 43         | INC            ; FF + 1 debe dar 00 (verifica el valor FF)
+20h       | 84 FB 00   | JNZ FBh      ; JNZ fallo      ; se esperaba Z=1
+23h       | 43         | INC            ; R1 = 00h + 1 = 01h
+24h       | 42         | DEC            ; 01 - 1 debe dar 00 (verifica el valor 01)
+25h       | 84 FB 00   | JNZ FBh      ; JNZ fallo      ; se esperaba Z=1
+28h       | 42         | DEC            ; R1 = 00h - 1 = FFh
+29h       | 86 FB 00   | JNS FBh      ; JNS fallo      ; se esperaba S=1
+2Ch       | 43         | INC            ; FF + 1 debe dar 00 (verifica el valor FF)
+2Dh       | 84 FB 00   | JNZ FBh      ; JNZ fallo      ; se esperaba Z=1
+30h       | 47 00      | MOVI R1,00h
+32h       | 40         | NOT            ; R1 = not 00h = FFh
+33h       | 43         | INC            ; FF + 1 debe dar 00 (verifica el valor FF)
+34h       | 84 FB 00   | JNZ FBh      ; JNZ fallo      ; se esperaba Z=1
+
+== 3. SUB: normal, con prestamo (R0 < R1) e igualdad; opcodes sin definir (NOP) ==
+37h       | 47 17      | MOVI R1,17h
+39h       | 44         | SUB            ; R1 = FDh - 17h = E6h
+3Ah       | 46         | MOV R0,R1      ; R0 = valor obtenido E6h
+3Bh       | 47 E6      | MOVI R1,E6h    ; R1 = valor esperado
+3Dh       | 4A         | CMP            ; Z=1 si coinciden
+3Eh       | 84 FC 00   | JNZ FCh      ; JNZ fallo
+41h       | 47 FF      | MOVI R1,FFh
+43h       | 44         | SUB            ; R1 = E6h - FFh = E7h
+44h       | 46         | MOV R0,R1      ; R0 = valor obtenido E7h
+45h       | 47 E7      | MOVI R1,E7h    ; R1 = valor esperado
+47h       | 4A         | CMP            ; Z=1 si coinciden
+48h       | 84 FC 00   | JNZ FCh      ; JNZ fallo
+4Bh       | 44         | SUB            ; R1 = E7h - E7h = 00h
+4Ch       | 84 FC 00   | JNZ FCh      ; JNZ fallo      ; se esperaba Z=1
+4Fh       | 87         | (opcode 87h sin definir = NOP de 1 byte)
+50h       | 4E         | (opcode 4Eh sin definir = NOP de 1 byte)
+
+== 4. ADD con acarreo y resultado distinto de cero (Z=0,C=1,S=0), con un NOP en medio ==
+51h       | 47 30      | MOVI R1,30h
+53h       | 00         | (opcode 00h sin definir = NOP de 1 byte)
+54h       | 45         | ADD            ; R1 = E7h + 30h = 17h
+55h       | 85 FC 00   | JNC FCh      ; JNC fallo      ; se esperaba C=1
+58h       | 81 FC 00   | JZ FCh      ; JZ  fallo      ; se esperaba Z=0
+5Bh       | 46         | MOV R0,R1      ; R0 = valor obtenido 17h
+5Ch       | 47 17      | MOVI R1,17h    ; R1 = valor esperado
+5Eh       | 4A         | CMP            ; Z=1 si coinciden
+5Fh       | 84 FC 00   | JNZ FCh      ; JNZ fallo
+
+== 5. CMP: R0 > R1 y R0 < R1; no debe modificar R0 ni R1 ==
+62h       | 47 10      | MOVI R1,10h
+64h       | 4A         | CMP            ; R0 - R1 = 07 (R0 > R1)
+65h       | 81 FC 00   | JZ FCh      ; JZ  fallo      ; se esperaba Z=0
+68h       | 83 FC 00   | JS FCh      ; JS  fallo      ; se esperaba S=0
+6Bh       | 46         | MOV R0,R1      ; R0 = valor obtenido 10h
+6Ch       | 47 10      | MOVI R1,10h    ; R1 = valor esperado
+6Eh       | 4A         | CMP            ; Z=1 si coinciden
+6Fh       | 84 FC 00   | JNZ FCh      ; JNZ fallo
+72h       | 47 20      | MOVI R1,20h
+74h       | 4A         | CMP            ; R0 - R1 = F0 (R0 < R1, prestamo)
+75h       | 86 FC 00   | JNS FCh      ; JNS fallo      ; se esperaba S=1
+78h       | 4B         | MOV R1,R0      ; R1 = R0 (R0 no cambio)
+79h       | 46         | MOV R0,R1      ; R0 = valor obtenido 10h
+7Ah       | 47 10      | MOVI R1,10h    ; R1 = valor esperado
+7Ch       | 4A         | CMP            ; Z=1 si coinciden
+7Dh       | 84 FC 00   | JNZ FCh      ; JNZ fallo
+
+== 6. ESTADO X: ADD con resultado 00 y acarreo (Z=1,C=1,S=0); LF=0: MOV, MOV R1<-R2 (4C), STORE, LOAD y SWAP (4D); matriz ==
+80h       | 47 F0      | MOVI R1,F0h
+82h       | 45         | ADD            ; R1 = 10h + F0h = 00h
+83h       | 47 3E      | MOVI R1,3Eh
+85h       | 48         | MOV R2,R1      ; R2 = 3Eh (valor final observable)
+86h       | 47 5C      | MOVI R1,5Ch
+88h       | 46         | MOV R0,R1      ; R0 = 5Ch
+89h       | 4C         | MOV R1,R2      ; R1 = R2 = 3Eh (opcode 4C)
+8Ah       | 71 FF 00   | STORE R1,[FFh]  ; M[FFh] = 3Eh
+8Dh       | 73 F9 00   | STORE R0,[F9h]  ; M[F9h] = 5Ch
+90h       | 70 F9 00   | LOAD R1,[F9h]   ; R1 = 5Ch
+93h       | 72 FF 00   | LOAD R0,[FFh]   ; R0 = 3Eh
+96h       | 4D         | SWAP R0,R1     ; R0 = 5Ch, R1 = 3Eh (opcode 4D, via T)
+97h       | 81 9B 00   | JZ 9Bh      ; JZ   sigue    ; Z=1 -> debe saltar
+9Ah       | FF         | FIN            ; X: JZ no salto con Z=1
+9Bh       | 84 FD 00   | JNZ FDh      ; JNZ  fallo    ; Z=1 -> NO debe saltar
+9Eh       | 82 A2 00   | JC A2h      ; JC   sigue    ; C=1 -> debe saltar
+A1h       | FF         | FIN            ; X: JC no salto con C=1
+A2h       | 85 FD 00   | JNC FDh      ; JNC  fallo    ; C=1 -> NO debe saltar
+A5h       | 83 FD 00   | JS FDh      ; JS   fallo    ; S=0 -> NO debe saltar
+A8h       | 86 AC 00   | JNS ACh      ; JNS  sigue    ; S=0 -> debe saltar
+ABh       | FF         | FIN            ; X: JNS no salto con S=0
+ACh       | 44         | SUB            ; R1 = 5Ch - 3Eh = 1Eh
+ADh       | 46         | MOV R0,R1      ; R0 = valor obtenido 1Eh
+AEh       | 47 1E      | MOVI R1,1Eh    ; R1 = valor esperado
+B0h       | 4A         | CMP            ; Z=1 si coinciden
+B1h       | 84 FE 00   | JNZ FEh      ; JNZ fallo
+
+== 7. ESTADO Y: ADD con resultado >= 80 sin acarreo (Z=0,C=0,S=1); MOV y LOAD (00h) con LF=0; matriz ==
+B4h       | 47 70      | MOVI R1,70h
+B6h       | 45         | ADD            ; R1 = 1Eh + 70h = 8Eh
+B7h       | 4B         | MOV R1,R0      ; LF=0: no debe tocar las banderas
+B8h       | 70 00 00   | LOAD R1,[00h]   ; R1 = 47h
+BBh       | 81 FD 00   | JZ FDh      ; JZ   fallo    ; Z=0 -> NO debe saltar
+BEh       | 84 C2 00   | JNZ C2h      ; JNZ  sigue    ; Z=0 -> debe saltar
+C1h       | FF         | FIN            ; Y: JNZ no salto con Z=0
+C2h       | 82 FD 00   | JC FDh      ; JC   fallo    ; C=0 -> NO debe saltar
+C5h       | 85 C9 00   | JNC C9h      ; JNC  sigue    ; C=0 -> debe saltar
+C8h       | FF         | FIN            ; Y: JNC no salto con C=0
+C9h       | 83 CD 00   | JS CDh      ; JS   sigue    ; S=1 -> debe saltar
+CCh       | FF         | FIN            ; Y: JS no salto con S=1
+CDh       | 86 FD 00   | JNS FDh      ; JNS  fallo    ; S=1 -> NO debe saltar
+D0h       | 46         | MOV R0,R1      ; R0 = valor obtenido 47h
+D1h       | 47 47      | MOVI R1,47h    ; R1 = valor esperado
+D3h       | 4A         | CMP            ; Z=1 si coinciden
+D4h       | 84 FE 00   | JNZ FEh      ; JNZ fallo
+
+== 8. SALTOS: JMP adelante/atras y bucles con JNZ y JNS ==
+D7h       | 80 DF 00   | JMP DFh      ; JMP L2        ; adelante
+DAh       | FF         | FIN            ; JMP adelante no salto
+DBh       | 80 E3 00   | JMP E3h      ; JMP L3        ; adelante
+DEh       | FF         | FIN            ; JMP L1->L3 no salto
+DFh       | 80 DB 00   | JMP DBh      ; JMP L1        ; ATRAS
+E2h       | FF         | FIN            ; JMP atras no salto
+E3h       | 47 03      | MOVI R1,03h    ; contador
+E5h       | 42         | DEC            ; R1 = 03h - 1 = 02h
+E6h       | 84 E5 00   | JNZ E5h      ; JNZ bucle1   ; repite mientras Z=0
+E9h       | 47 02      | MOVI R1,02h    ; contador
+EBh       | 42         | DEC            ; R1 = 02h - 1 = 01h
+ECh       | 86 EB 00   | JNS EBh      ; JNS bucle2   ; repite mientras S=0 (termina al pasar a FF)
+EFh       | 43         | INC            ; FF + 1 debe dar 00 (verifica el valor FF)
+F0h       | 84 FD 00   | JNZ FDh      ; JNZ fallo      ; se esperaba Z=1
+
+== 9. EXITO ==
+F3h       | 47 A5      | MOVI R1,A5h
+F5h       | 71 FF 00   | STORE R1,[FFh]  ; marca de exito M[FFh] = A5h
+F8h       | FF         | FIN            ; OK  FIN de exito
+FAh       | FF         | FIN            ; FALLO en MOVI / MOV R0<-R1 / MOV R1<-R0
+FBh       | FF         | FIN            ; FALLO en NOT / AND / OR / INC / DEC
+FCh       | FF         | FIN            ; FALLO en ADD / SUB / CMP
+FDh       | FF         | FIN            ; FALLO en saltos condicionales y bucles (un salto se tomo cuando NO debia o no se tomo)
+FEh       | FF         | FIN            ; FALLO en LOAD / STORE / SWAP / MOV R1<-R2
+
+DATOS: M[F9h] y M[FFh] empiezan en 00h; el programa escribe 5Ch en F9h (STORE) y deja A5h en FFh (valor de control).
+
+COMO LEER EL RESULTADO (al detenerse la FSM en FIN, PC apunta una direccion despues del FIN):
+  FIN en F8h (PC=F9h): OK  FIN de exito
+  FIN en FAh (PC=FBh): FALLO en MOVI / MOV R0<-R1 / MOV R1<-R0
+  FIN en FBh (PC=FCh): FALLO en NOT / AND / OR / INC / DEC
+  FIN en FCh (PC=FDh): FALLO en ADD / SUB / CMP
+  FIN en FDh (PC=FEh): FALLO en saltos condicionales y bucles (un salto se tomo cuando NO debia o no se tomo)
+  FIN en FEh (PC=FFh): FALLO en LOAD / STORE / SWAP / MOV R1<-R2
+
+Exito: FIN en F8h, R0=47h, R1=A5h, R2=3Eh, M[F9h]=5Ch
+Fallos en saltos (FIN en una direccion < F8h): direcciones y causa:
+  FIN en 9Ah: X: JZ no salto con Z=1
+  FIN en A1h: X: JC no salto con C=1
+  FIN en ABh: X: JNS no salto con S=0
+  FIN en C1h: Y: JNZ no salto con Z=0
+  FIN en C8h: Y: JNC no salto con C=0
+  FIN en CCh: Y: JS no salto con S=1
+  FIN en DAh: JMP adelante no salto
+  FIN en DEh: JMP L1->L3 no salto
+  FIN en E2h: JMP atras no salto

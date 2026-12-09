@@ -66,27 +66,12 @@
       <a name="label" val="dirL"/>
       <a name="width" val="8"/>
     </comp>
-    <comp lib="0" loc="(1030,710)" name="Splitter">
-      <a name="bit0" val="1"/>
-      <a name="bit10" val="0"/>
-      <a name="bit11" val="0"/>
-      <a name="bit12" val="0"/>
-      <a name="bit13" val="0"/>
-      <a name="bit14" val="0"/>
-      <a name="bit15" val="0"/>
-      <a name="bit2" val="1"/>
-      <a name="bit3" val="1"/>
-      <a name="bit4" val="1"/>
-      <a name="bit5" val="1"/>
-      <a name="bit6" val="1"/>
-      <a name="bit7" val="1"/>
-      <a name="bit8" val="0"/>
-      <a name="bit9" val="0"/>
-      <a name="facing" val="west"/>
-      <a name="incoming" val="16"/>
+    <comp lib="0" loc="(1030,770)" name="Tunnel">
+      <a name="label" val="salidaPC"/>
+      <a name="width" val="16"/>
     </comp>
-    <comp lib="0" loc="(1050,710)" name="Tunnel">
-      <a name="label" val="SalidaHL"/>
+    <comp lib="0" loc="(110,580)" name="Tunnel">
+      <a name="label" val="EntradaPC"/>
       <a name="width" val="16"/>
     </comp>
     <comp lib="0" loc="(120,260)" name="Tunnel">
@@ -225,6 +210,10 @@
     <comp lib="0" loc="(1550,630)" name="Constant">
       <a name="width" val="8"/>
     </comp>
+    <comp lib="0" loc="(1680,1010)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalAlu"/>
+    </comp>
     <comp lib="0" loc="(1680,760)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="SalidaFlags"/>
@@ -241,6 +230,11 @@
     <comp lib="0" loc="(1680,860)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="Clear"/>
+    </comp>
+    <comp lib="0" loc="(1680,960)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalidaALU"/>
+      <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(170,180)" name="Probe">
       <a name="appearance" val="NewPins"/>
@@ -267,6 +261,10 @@
     <comp lib="0" loc="(180,280)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="Flags"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(1800,960)" name="Tunnel">
+      <a name="label" val="BusDatos"/>
       <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(1810,760)" name="Tunnel">
@@ -298,16 +296,28 @@
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="west"/>
     </comp>
-    <comp lib="0" loc="(2010,760)" name="Tunnel">
+    <comp lib="0" loc="(2010,900)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SalidaALU"/>
+      <a name="label" val="SalT"/>
+    </comp>
+    <comp lib="0" loc="(2020,760)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BusDatos"/>
       <a name="width" val="8"/>
     </comp>
-    <comp lib="0" loc="(2010,810)" name="Tunnel">
+    <comp lib="0" loc="(2020,800)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SalAlu"/>
+      <a name="label" val="LT"/>
     </comp>
-    <comp lib="0" loc="(2130,760)" name="Tunnel">
+    <comp lib="0" loc="(2020,830)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(2020,860)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Clear"/>
+    </comp>
+    <comp lib="0" loc="(2240,760)" name="Tunnel">
       <a name="label" val="BusDatos"/>
       <a name="width" val="8"/>
     </comp>
@@ -315,35 +325,26 @@
       <a name="label" val="CO"/>
       <a name="width" val="8"/>
     </comp>
-    <comp lib="0" loc="(290,680)" name="Tunnel">
+    <comp lib="0" loc="(420,780)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SalidaHL"/>
-      <a name="width" val="16"/>
+      <a name="label" val="LH"/>
     </comp>
-    <comp lib="0" loc="(320,680)" name="Tunnel">
-      <a name="label" val="EntradaPC"/>
-      <a name="width" val="16"/>
-    </comp>
-    <comp lib="0" loc="(440,760)" name="Tunnel">
+    <comp lib="0" loc="(420,810)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="Lpc"/>
+      <a name="label" val="LL"/>
     </comp>
-    <comp lib="0" loc="(440,800)" name="Tunnel">
+    <comp lib="0" loc="(420,840)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="clk"/>
     </comp>
-    <comp lib="0" loc="(440,830)" name="Tunnel">
+    <comp lib="0" loc="(420,870)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="Clear"/>
     </comp>
-    <comp lib="0" loc="(440,860)" name="Tunnel">
+    <comp lib="0" loc="(420,910)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="Ipc"/>
-    </comp>
-    <comp lib="0" loc="(440,900)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="EntradaPC"/>
-      <a name="width" val="16"/>
+      <a name="label" val="BusDatos"/>
+      <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(470,240)" name="Tunnel">
       <a name="label" val="Clear"/>
@@ -378,6 +379,9 @@
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
     </comp>
+    <comp lib="0" loc="(470,640)" name="Tunnel">
+      <a name="label" val="LT"/>
+    </comp>
     <comp lib="0" loc="(520,180)" name="Probe">
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="west"/>
@@ -387,7 +391,6 @@
       <a name="label" val="BusDatos"/>
       <a name="width" val="8"/>
     </comp>
-    <comp lib="0" loc="(540,720)" name="Power"/>
     <comp lib="0" loc="(560,260)" name="Tunnel">
       <a name="label" val="Lpc"/>
     </comp>
@@ -422,34 +425,35 @@
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="west"/>
     </comp>
-    <comp lib="0" loc="(580,770)" name="Tunnel">
-      <a name="label" val="salidaPC"/>
+    <comp lib="0" loc="(560,660)" name="Tunnel">
+      <a name="label" val="SalT"/>
+    </comp>
+    <comp lib="0" loc="(660,730)" name="Splitter">
+      <a name="bit0" val="1"/>
+      <a name="bit10" val="0"/>
+      <a name="bit11" val="0"/>
+      <a name="bit12" val="0"/>
+      <a name="bit13" val="0"/>
+      <a name="bit14" val="0"/>
+      <a name="bit15" val="0"/>
+      <a name="bit2" val="1"/>
+      <a name="bit3" val="1"/>
+      <a name="bit4" val="1"/>
+      <a name="bit5" val="1"/>
+      <a name="bit6" val="1"/>
+      <a name="bit7" val="1"/>
+      <a name="bit8" val="0"/>
+      <a name="bit9" val="0"/>
+      <a name="facing" val="west"/>
+      <a name="incoming" val="16"/>
+    </comp>
+    <comp lib="0" loc="(680,730)" name="Tunnel">
+      <a name="label" val="SalidaHL"/>
       <a name="width" val="16"/>
     </comp>
     <comp lib="0" loc="(760,150)" name="Probe">
       <a name="appearance" val="NewPins"/>
       <a name="radix" val="16"/>
-    </comp>
-    <comp lib="0" loc="(790,760)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="LH"/>
-    </comp>
-    <comp lib="0" loc="(790,790)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="LL"/>
-    </comp>
-    <comp lib="0" loc="(790,820)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="clk"/>
-    </comp>
-    <comp lib="0" loc="(790,850)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="Clear"/>
-    </comp>
-    <comp lib="0" loc="(790,890)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="BusDatos"/>
-      <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(810,260)" name="Probe">
       <a name="appearance" val="NewPins"/>
@@ -501,9 +505,35 @@
       <a name="label" val="entDat"/>
       <a name="width" val="8"/>
     </comp>
+    <comp lib="0" loc="(890,760)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Lpc"/>
+    </comp>
+    <comp lib="0" loc="(890,800)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(890,830)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Clear"/>
+    </comp>
+    <comp lib="0" loc="(890,860)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Ipc"/>
+    </comp>
+    <comp lib="0" loc="(890,900)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="EntradaPC"/>
+      <a name="width" val="16"/>
+    </comp>
     <comp lib="0" loc="(90,120)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(90,580)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="SalidaHL"/>
+      <a name="width" val="16"/>
     </comp>
     <comp lib="0" loc="(90,60)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -513,6 +543,7 @@
       <a name="facing" val="east"/>
       <a name="label" val="oe"/>
     </comp>
+    <comp lib="0" loc="(990,720)" name="Power"/>
     <comp lib="1" loc="(1590,160)" name="OR Gate">
       <a name="size" val="30"/>
       <a name="width" val="8"/>
@@ -524,7 +555,10 @@
     <comp lib="1" loc="(1590,240)" name="NOT Gate">
       <a name="width" val="8"/>
     </comp>
-    <comp lib="1" loc="(2090,760)" name="Controlled Buffer">
+    <comp lib="1" loc="(1760,960)" name="Controlled Buffer">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(2200,760)" name="Controlled Buffer">
       <a name="width" val="8"/>
     </comp>
     <comp lib="1" loc="(450,340)" name="NOT Gate">
@@ -559,6 +593,11 @@
     <comp lib="3" loc="(1600,520)" name="Subtractor"/>
     <comp lib="3" loc="(1600,620)" name="Adder"/>
     <comp lib="3" loc="(1800,360)" name="Comparator"/>
+    <comp lib="4" loc="(1010,770)" name="Counter">
+      <a name="appearance" val="classic"/>
+      <a name="max" val="0xffff"/>
+      <a name="width" val="16"/>
+    </comp>
     <comp lib="4" loc="(1030,160)" name="Register">
       <a name="appearance" val="classic"/>
     </comp>
@@ -591,18 +630,16 @@
       <a name="asyncread" val="true"/>
       <a name="databus" val="bidir"/>
     </comp>
+    <comp lib="4" loc="(2110,760)" name="Register">
+      <a name="appearance" val="classic"/>
+    </comp>
     <comp lib="4" loc="(220,770)" name="Register">
       <a name="appearance" val="classic"/>
     </comp>
-    <comp lib="4" loc="(560,770)" name="Counter">
-      <a name="appearance" val="classic"/>
-      <a name="max" val="0xffff"/>
-      <a name="width" val="16"/>
-    </comp>
-    <comp lib="4" loc="(880,750)" name="Register">
+    <comp lib="4" loc="(510,770)" name="Register">
       <a name="appearance" val="classic"/>
     </comp>
-    <comp lib="4" loc="(970,750)" name="Register">
+    <comp lib="4" loc="(600,770)" name="Register">
       <a name="appearance" val="classic"/>
     </comp>
     <comp lib="8" loc="(1005,35)" name="Text">
@@ -619,6 +656,11 @@
       <a name="color" val="#ff5f2f"/>
       <a name="font" val="SansSerif bold 30"/>
       <a name="text" val="alu"/>
+    </comp>
+    <comp lib="8" loc="(1735,925)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="bufferalu"/>
     </comp>
     <comp lib="8" loc="(1755,725)" name="Text">
       <a name="color" val="#ff5f2f"/>
@@ -639,25 +681,30 @@
       <a name="font" val="SansSerif bold 30"/>
       <a name="text" val="ri"/>
     </comp>
-    <comp lib="8" loc="(2065,725)" name="Text">
+    <comp lib="8" loc="(2094,724)" name="Text">
       <a name="color" val="#ff5f2f"/>
       <a name="font" val="SansSerif bold 30"/>
-      <a name="text" val="bufferalu"/>
+      <a name="text" val="t"/>
+    </comp>
+    <comp lib="8" loc="(2205,724)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="bufferT"/>
     </comp>
     <comp lib="8" loc="(315,35)" name="Text">
       <a name="color" val="#ff5f2f"/>
       <a name="font" val="SansSerif bold 30"/>
       <a name="text" val="ram"/>
     </comp>
-    <comp lib="8" loc="(495,735)" name="Text">
-      <a name="color" val="#ff5f2f"/>
-      <a name="font" val="SansSerif bold 30"/>
-      <a name="text" val="pc"/>
-    </comp>
-    <comp lib="8" loc="(860,710)" name="Text">
+    <comp lib="8" loc="(458,745)" name="Text">
       <a name="color" val="#ff5f2f"/>
       <a name="font" val="SansSerif bold 30"/>
       <a name="text" val="hl"/>
+    </comp>
+    <comp lib="8" loc="(943,729)" name="Text">
+      <a name="color" val="#ff5f2f"/>
+      <a name="font" val="SansSerif bold 30"/>
+      <a name="text" val="pc"/>
     </comp>
     <comp loc="(420,240)" name="control">
       <a name="appearance" val="logisim_evolution"/>
@@ -665,6 +712,7 @@
     <wire from="(100,110)" to="(200,110)"/>
     <wire from="(100,30)" to="(120,30)"/>
     <wire from="(100,90)" to="(100,110)"/>
+    <wire from="(1000,790)" to="(1000,830)"/>
     <wire from="(1010,110)" to="(1010,120)"/>
     <wire from="(1010,180)" to="(1010,190)"/>
     <wire from="(1010,260)" to="(1010,270)"/>
@@ -673,6 +721,7 @@
     <wire from="(1010,470)" to="(1010,480)"/>
     <wire from="(1010,560)" to="(1010,570)"/>
     <wire from="(1010,630)" to="(1010,640)"/>
+    <wire from="(1010,770)" to="(1030,770)"/>
     <wire from="(1020,110)" to="(1020,130)"/>
     <wire from="(1020,180)" to="(1020,200)"/>
     <wire from="(1020,260)" to="(1020,280)"/>
@@ -688,7 +737,6 @@
     <wire from="(1030,450)" to="(1090,450)"/>
     <wire from="(1030,540)" to="(1100,540)"/>
     <wire from="(1030,610)" to="(1040,610)"/>
-    <wire from="(1030,710)" to="(1050,710)"/>
     <wire from="(1030,90)" to="(1040,90)"/>
     <wire from="(1040,550)" to="(1130,550)"/>
     <wire from="(1040,610)" to="(1040,620)"/>
@@ -846,10 +894,12 @@
     <wire from="(1660,190)" to="(1760,190)"/>
     <wire from="(1670,200)" to="(1670,620)"/>
     <wire from="(1670,200)" to="(1760,200)"/>
+    <wire from="(1680,1010)" to="(1750,1010)"/>
     <wire from="(1680,760)" to="(1740,760)"/>
     <wire from="(1680,800)" to="(1710,800)"/>
     <wire from="(1680,830)" to="(1750,830)"/>
     <wire from="(1680,860)" to="(1760,860)"/>
+    <wire from="(1680,960)" to="(1740,960)"/>
     <wire from="(1690,460)" to="(1690,550)"/>
     <wire from="(1690,550)" to="(1760,550)"/>
     <wire from="(1690,570)" to="(1690,660)"/>
@@ -876,8 +926,10 @@
     <wire from="(1740,530)" to="(1760,530)"/>
     <wire from="(1750,370)" to="(1760,370)"/>
     <wire from="(1750,780)" to="(1750,830)"/>
+    <wire from="(1750,970)" to="(1750,1010)"/>
     <wire from="(1760,420)" to="(1850,420)"/>
     <wire from="(1760,780)" to="(1760,860)"/>
+    <wire from="(1760,960)" to="(1800,960)"/>
     <wire from="(1770,760)" to="(1810,760)"/>
     <wire from="(1780,210)" to="(1780,270)"/>
     <wire from="(1780,580)" to="(1780,680)"/>
@@ -913,13 +965,20 @@
     <wire from="(1930,280)" to="(1970,280)"/>
     <wire from="(1930,350)" to="(1960,350)"/>
     <wire from="(200,790)" to="(200,840)"/>
-    <wire from="(2010,760)" to="(2070,760)"/>
-    <wire from="(2010,810)" to="(2080,810)"/>
-    <wire from="(2080,770)" to="(2080,810)"/>
-    <wire from="(2090,760)" to="(2130,760)"/>
+    <wire from="(2010,900)" to="(2190,900)"/>
+    <wire from="(2020,760)" to="(2080,760)"/>
+    <wire from="(2020,800)" to="(2050,800)"/>
+    <wire from="(2020,830)" to="(2090,830)"/>
+    <wire from="(2020,860)" to="(2100,860)"/>
+    <wire from="(2050,770)" to="(2050,800)"/>
+    <wire from="(2050,770)" to="(2080,770)"/>
+    <wire from="(2090,780)" to="(2090,830)"/>
     <wire from="(210,790)" to="(210,870)"/>
+    <wire from="(2100,780)" to="(2100,860)"/>
+    <wire from="(2110,760)" to="(2180,760)"/>
+    <wire from="(2190,770)" to="(2190,900)"/>
     <wire from="(220,770)" to="(260,770)"/>
-    <wire from="(290,680)" to="(320,680)"/>
+    <wire from="(2200,760)" to="(2240,760)"/>
     <wire from="(420,240)" to="(470,240)"/>
     <wire from="(420,260)" to="(560,260)"/>
     <wire from="(420,280)" to="(470,280)"/>
@@ -940,59 +999,66 @@
     <wire from="(420,580)" to="(560,580)"/>
     <wire from="(420,600)" to="(470,600)"/>
     <wire from="(420,620)" to="(560,620)"/>
-    <wire from="(440,760)" to="(530,760)"/>
-    <wire from="(440,800)" to="(540,800)"/>
-    <wire from="(440,830)" to="(550,830)"/>
-    <wire from="(440,860)" to="(500,860)"/>
-    <wire from="(440,900)" to="(480,900)"/>
+    <wire from="(420,640)" to="(470,640)"/>
+    <wire from="(420,660)" to="(560,660)"/>
+    <wire from="(420,780)" to="(480,780)"/>
+    <wire from="(420,810)" to="(560,810)"/>
+    <wire from="(420,840)" to="(490,840)"/>
+    <wire from="(420,870)" to="(500,870)"/>
+    <wire from="(420,910)" to="(460,910)"/>
     <wire from="(450,140)" to="(500,140)"/>
     <wire from="(450,340)" to="(560,340)"/>
     <wire from="(450,360)" to="(470,360)"/>
-    <wire from="(480,770)" to="(480,900)"/>
-    <wire from="(480,770)" to="(530,770)"/>
+    <wire from="(460,770)" to="(460,910)"/>
+    <wire from="(460,770)" to="(480,770)"/>
+    <wire from="(460,910)" to="(550,910)"/>
+    <wire from="(490,790)" to="(490,840)"/>
+    <wire from="(490,840)" to="(580,840)"/>
     <wire from="(500,140)" to="(500,180)"/>
     <wire from="(500,140)" to="(540,140)"/>
     <wire from="(500,180)" to="(520,180)"/>
-    <wire from="(500,780)" to="(500,860)"/>
-    <wire from="(500,780)" to="(530,780)"/>
-    <wire from="(540,720)" to="(540,750)"/>
-    <wire from="(540,790)" to="(540,800)"/>
-    <wire from="(550,790)" to="(550,830)"/>
-    <wire from="(560,770)" to="(580,770)"/>
+    <wire from="(500,790)" to="(500,870)"/>
+    <wire from="(500,870)" to="(590,870)"/>
+    <wire from="(510,770)" to="(530,770)"/>
+    <wire from="(530,740)" to="(530,770)"/>
+    <wire from="(530,740)" to="(640,740)"/>
+    <wire from="(550,770)" to="(550,910)"/>
+    <wire from="(550,770)" to="(570,770)"/>
+    <wire from="(560,780)" to="(560,810)"/>
+    <wire from="(560,780)" to="(570,780)"/>
+    <wire from="(580,790)" to="(580,840)"/>
+    <wire from="(590,790)" to="(590,870)"/>
+    <wire from="(600,770)" to="(620,770)"/>
+    <wire from="(620,750)" to="(620,770)"/>
+    <wire from="(620,750)" to="(640,750)"/>
+    <wire from="(660,730)" to="(680,730)"/>
     <wire from="(760,150)" to="(890,150)"/>
-    <wire from="(790,760)" to="(850,760)"/>
-    <wire from="(790,790)" to="(930,790)"/>
-    <wire from="(790,820)" to="(860,820)"/>
-    <wire from="(790,850)" to="(870,850)"/>
-    <wire from="(790,890)" to="(830,890)"/>
     <wire from="(810,260)" to="(890,260)"/>
     <wire from="(810,340)" to="(860,340)"/>
     <wire from="(830,440)" to="(880,440)"/>
-    <wire from="(830,750)" to="(830,890)"/>
-    <wire from="(830,750)" to="(850,750)"/>
-    <wire from="(830,890)" to="(920,890)"/>
     <wire from="(840,540)" to="(890,540)"/>
     <wire from="(850,50)" to="(870,50)"/>
     <wire from="(850,580)" to="(950,580)"/>
     <wire from="(850,610)" to="(960,610)"/>
     <wire from="(860,410)" to="(880,410)"/>
-    <wire from="(860,770)" to="(860,820)"/>
-    <wire from="(860,820)" to="(950,820)"/>
     <wire from="(870,210)" to="(890,210)"/>
     <wire from="(870,510)" to="(890,510)"/>
-    <wire from="(870,770)" to="(870,850)"/>
-    <wire from="(870,850)" to="(960,850)"/>
     <wire from="(870,90)" to="(890,90)"/>
     <wire from="(880,380)" to="(880,410)"/>
     <wire from="(880,410)" to="(880,440)"/>
-    <wire from="(880,750)" to="(900,750)"/>
     <wire from="(890,210)" to="(1150,210)"/>
     <wire from="(890,210)" to="(890,260)"/>
     <wire from="(890,510)" to="(1290,510)"/>
     <wire from="(890,510)" to="(890,540)"/>
+    <wire from="(890,760)" to="(980,760)"/>
+    <wire from="(890,800)" to="(990,800)"/>
+    <wire from="(890,830)" to="(1000,830)"/>
+    <wire from="(890,860)" to="(950,860)"/>
     <wire from="(890,90)" to="(890,150)"/>
     <wire from="(890,90)" to="(980,90)"/>
+    <wire from="(890,900)" to="(930,900)"/>
     <wire from="(90,120)" to="(200,120)"/>
+    <wire from="(90,580)" to="(110,580)"/>
     <wire from="(90,60)" to="(110,60)"/>
     <wire from="(90,90)" to="(100,90)"/>
     <wire from="(900,300)" to="(910,300)"/>
@@ -1003,8 +1069,6 @@
     <wire from="(900,350)" to="(930,350)"/>
     <wire from="(900,360)" to="(920,360)"/>
     <wire from="(900,370)" to="(910,370)"/>
-    <wire from="(900,720)" to="(1010,720)"/>
-    <wire from="(900,720)" to="(900,750)"/>
     <wire from="(910,100)" to="(1000,100)"/>
     <wire from="(910,100)" to="(910,300)"/>
     <wire from="(910,370)" to="(910,620)"/>
@@ -1013,14 +1077,12 @@
     <wire from="(920,170)" to="(920,310)"/>
     <wire from="(920,360)" to="(920,550)"/>
     <wire from="(920,550)" to="(1000,550)"/>
-    <wire from="(920,750)" to="(920,890)"/>
-    <wire from="(920,750)" to="(940,750)"/>
     <wire from="(930,250)" to="(1000,250)"/>
     <wire from="(930,250)" to="(930,320)"/>
     <wire from="(930,350)" to="(930,460)"/>
     <wire from="(930,460)" to="(1000,460)"/>
-    <wire from="(930,760)" to="(930,790)"/>
-    <wire from="(930,760)" to="(940,760)"/>
+    <wire from="(930,770)" to="(930,900)"/>
+    <wire from="(930,770)" to="(980,770)"/>
     <wire from="(940,320)" to="(1000,320)"/>
     <wire from="(940,320)" to="(940,330)"/>
     <wire from="(940,340)" to="(940,390)"/>
@@ -1041,7 +1103,8 @@
     <wire from="(950,570)" to="(950,580)"/>
     <wire from="(950,580)" to="(950,640)"/>
     <wire from="(950,640)" to="(1010,640)"/>
-    <wire from="(950,770)" to="(950,820)"/>
+    <wire from="(950,780)" to="(950,860)"/>
+    <wire from="(950,780)" to="(980,780)"/>
     <wire from="(960,130)" to="(1020,130)"/>
     <wire from="(960,130)" to="(960,200)"/>
     <wire from="(960,200)" to="(1020,200)"/>
@@ -1058,8 +1121,6 @@
     <wire from="(960,580)" to="(960,610)"/>
     <wire from="(960,610)" to="(960,650)"/>
     <wire from="(960,650)" to="(1020,650)"/>
-    <wire from="(960,770)" to="(960,850)"/>
-    <wire from="(970,750)" to="(990,750)"/>
     <wire from="(980,160)" to="(1000,160)"/>
     <wire from="(980,160)" to="(980,240)"/>
     <wire from="(980,240)" to="(1000,240)"/>
@@ -1075,20 +1136,24 @@
     <wire from="(980,610)" to="(1000,610)"/>
     <wire from="(980,90)" to="(1000,90)"/>
     <wire from="(980,90)" to="(980,160)"/>
-    <wire from="(990,730)" to="(1010,730)"/>
-    <wire from="(990,730)" to="(990,750)"/>
+    <wire from="(990,720)" to="(990,750)"/>
+    <wire from="(990,790)" to="(990,800)"/>
   </circuit>
   <vhdl name="control">-- ════════════════════════════════════════════════════════════════════════════
 --  UNIDAD DE CONTROL (FSM TIPO MOORE) — MICROPROCESADOR BÁSICO DE 8 BITS
 -- ════════════════════════════════════════════════════════════════════════════
 --
 --  PROBLEMA:
---    Implementar y extender la Unidad de Control síncrona de un procesador de
---    8 bits mediante una Máquina de Estados Finitos (FSM) tipo Moore,
---    documentando las últimas instrucciones agregadas (opcodes 48..4B, 72, 73,
---    84..86), la transferencia MOV R1 ← R0 (opcode 4B) en el estado S25 y los
---    saltos condicionales inversos JNZ, JNC y JNS (opcodes 84, 85 y 86), que
---    reutilizan el estado S14 y por tanto no agregan estados nuevos.
+--    Extender la Unidad de Control síncrona de un procesador de 8 bits (FSM
+--    tipo Moore) para aprovechar un cambio de hardware: un nuevo REGISTRO
+--    TEMPORAL T, conectado al BusDatos y gobernado por dos líneas nuevas:
+--      • LT   (Load T)  : T captura el valor que haya en BusDatos.
+--      • SalT (Sal. T)  : T coloca su valor en BusDatos.
+--    Con T se agregan estas instrucciones (junto con las anteriores):
+--      • 4C : MOV R1 ← R2          (estado S26)
+--      • 4D : SWAP R0 ↔ R1         (estados S27, S28 y S29, usando T)
+--    También se documentan los saltos inversos JNZ, JNC y JNS (opcodes 84, 85
+--    y 86), que reutilizan el estado S14 y no agregan estados.
 --
 --  FUNDAMENTOS TEÓRICOS:
 --    1. Modelo de Moore: Las salidas de control dependen exclusivamente del
@@ -1100,21 +1165,34 @@
 --    2. Temporización RTL (Register-Transfer Level): Cada estado dura 1 ciclo
 --       de reloj (T_clk). Las señales activadas durante el estado N se
 --       capturan en el flanco de subida (↑) que cierra N y surten efecto en N+1.
---    3. Exclusión mutua en el bus de datos: Nunca deben activarse de forma
---       simultánea SalAlu = '1' y oe = '0' para evitar contención eléctrica
---       (dos emisores escribiendo sobre BusDatos).
+--    3. Exclusión mutua en el bus de datos: BusDatos tiene TRES emisores
+--       posibles y solo uno puede estar activo en cada estado:
+--         memoria  → cs = '0' y oe = '0'
+--         ALU      → SalAlu = '1'
+--         registro T → SalT = '1'
+--       Activar dos a la vez provoca contención eléctrica (dos salidas
+--       escribiendo sobre el mismo bus).
 --    4. Búsqueda (fetch) dividida en dos estados: leer el opcode y avanzar el
 --       PC es UNA sola operación lógica, repartida en S01 (RI ← M(PC)) y
 --       S02 (PC ← PC + 1). Según la explicación del profesor, se separa en
 --       dos pasos para que el cambio del PC no afecte a la lectura que lo usa
 --       como dirección. Por eso toda instrucción gasta 2 ciclos de reloj en
 --       la búsqueda (S01 + S02) antes de sus estados de ejecución.
+--    5. Intercambio con registro temporal: con un solo bus, un registro no
+--       puede recibir el valor del otro mientras cede el suyo en el mismo
+--       ciclo (se perdería uno de los dos). Es como intercambiar el contenido
+--       de dos vasos: hace falta un tercer vaso. La secuencia de 3 pasos es:
+--         S27: T  ← R0      (se guarda R0 en T)
+--         S28: R0 ← R1      (R0 recibe R1; R0 original sigue a salvo en T)
+--         S29: R1 ← T       (R1 recibe el R0 original)
+--       Costo: 3 estados de ejecución + 2 de búsqueda = 5 ciclos de reloj, y
+--       las banderas no cambian (LF = '0').
 --
 --  DESGLOSE PASO A PASO:
 --    • [0] Librerías / Dependencias: Carga de tipos lógicos estándar IEEE.
 --    • [1] Entidad: Interfaz de reloj, reset, banderas, opcode y líneas de
---          control hacia la ruta de datos (PC, memoria, HL, RI, BR y ALU).
---    • [2] Declaraciones y Tipos: Definición enumerada de estados S00..S25.
+--          control hacia la ruta de datos (PC, memoria, HL, RI, BR, ALU y T).
+--    • [2] Declaraciones y Tipos: Definición enumerada de estados S00..S29.
 --    • [3] Proceso 1 (Secuencial): Registro de estado síncrono con reset.
 --    • [4] Proceso 2 (Combinacional): Decodificación de opcodes y saltos.
 --    • [5] Proceso 3 (Combinacional): Generación de microórdenes Moore.
@@ -1123,25 +1201,26 @@
 --  CONVENCIONES DE HARDWARE Y REGLAS DE DISEÑO
 -- ════════════════════════════════════════════════════════════════════════════
 --   • Polaridad: cs, oe activos en '0' | we activo en '1' |
---                el resto de señales son activas en '1'.
+--                el resto de señales (incluidas LT y SalT) son activas en '1'.
 --   • Lectura de memoria  : cs &lt;= '0'; oe &lt;= '0';
 --   • Escritura en memoria: cs &lt;= '0'; we &lt;= '1';  (oe permanece en '1')
 --   • Avance del PC       : Un pulso Ipc por cada byte de instrucción
 --                           (S02 para opcode, S04 para L, S06 para H, S13 dato).
---   • Codificación de registros:
+--   • Codificación de registros del banco BR:
 --       R0 = "000" | R1 = "001" | R2 = "010"
+--     El registro T NO pertenece al banco: se maneja solo con LT y SalT.
 --     La mayoría de operaciones escriben en R1; las excepciones son:
---       - MOV R0 ← R1 (S10) y LOAD R0 (S23) → escriben en R0 ("000").
---       - MOV R2 ← R1 (S20)                 → escribe en R2 ("010").
---     Estados que NO escriben ningún registro (wr = '0'):
+--       - MOV R0 ← R1 (S10), LOAD R0 (S23) y SWAP paso 2 (S28) → escriben en R0 ("000").
+--       - MOV R2 ← R1 (S20)                                    → escribe en R2 ("010").
+--     Estados que NO escriben ningún registro del banco (wr = '0'):
 --       - CMP / SUB sin guardar (S22), STORE (S08, S24), salto (S14),
---         FIN (S11) y los estados de búsqueda / lectura de dirección
---         (S00 a S06).
+--         FIN (S11), SWAP paso 1 (S27: solo carga T) y los estados de
+--         búsqueda / lectura de dirección (S00 a S06).
 --
 -- ════════════════════════════════════════════════════════════════════════════
 --  MAPA RÁPIDO DE OPCODES (CO → SECUENCIA DE ESTADOS)
 -- ════════════════════════════════════════════════════════════════════════════
---   • 1 Byte (ciclo: S01 → S02 → Sxx → S01):
+--   • 1 Byte (ciclo: S01 → S02 → Sxx → S01; SWAP usa S27 → S28 → S29):
 --       40 : NOT R1          (S15)  R1 ← ¬R1                  [LF = 1]
 --       41 : AND             (S16)  R1 ← R0 ∧ R1              [LF = 1]
 --       42 : DEC R1          (S17)  R1 ← R1 - 1               [LF = 1]
@@ -1153,6 +1232,9 @@
 --       49 : OR              (S21)  R1 ← R0 ∨ R1              [LF = 1]
 --       4A : CMP (SUB s/reg) (S22)  Flags ← f(R0 - R1)        [LF = 1, sin wr]
 --       4B : MOV R1 ← R0     (S25)  R1 ← R0                   [LF = 0]
+--       4C : MOV R1 ← R2     (S26)  R1 ← R2                   [LF = 0]
+--       4D : SWAP R0 ↔ R1    (S27, S28, S29)                  [LF = 0]
+--              S27: T ← R0 | S28: R0 ← R1 | S29: R1 ← T
 --       FF : FIN             (S11)  Detiene ejecución (bucle en S11)
 --
 --   • 2 Bytes (ciclo: S01 → S02 → S12 → S13 → S01):
@@ -1164,9 +1246,9 @@
 --       72 : LOAD R0         (S23)  R0 ← M(HL)
 --       73 : STORE R0        (S24)  M(HL) ← R0
 --       80 : JMP             (S14)  PC ← HL (salto incondicional)
---       81 : JZ              (S14 si Flags(0) = '1', sino S01)
---       82 : JC              (S14 si Flags(1) = '1', sino S01)
---       83 : JS              (S14 si Flags(2) = '1', sino S01)
+--       81 : JZ              (S14 si Flags(0) = '1', sino S01)  salta si Z = 1
+--       82 : JC              (S14 si Flags(1) = '1', sino S01)  salta si C = 1
+--       83 : JS              (S14 si Flags(2) = '1', sino S01)  salta si S = 1
 --       84 : JNZ             (S14 si Flags(0) = '0', sino S01)  salta si Z = 0
 --       85 : JNC             (S14 si Flags(1) = '0', sino S01)  salta si C = 0
 --       86 : JNS             (S14 si Flags(2) = '0', sino S01)  salta si S = 0
@@ -1178,7 +1260,9 @@
 --   000 : A (paso directo)   | 001 : A ∨ B (OR, S21)   | 010 : A ∧ B (AND)
 --   011 : ¬A (NOT)           | 100 : A - 1 (DEC)       | 101 : A + B (ADD)
 --   110 : A - B (SUB / CMP)  | 111 : A + 1 (INC)
---   Nota: Los 8 códigos de 3 bits están ocupados.
+--   Nota: Los 8 códigos de 3 bits están ocupados. El paso directo (000) es el
+--         que usan los MOV, los STORE y los pasos S27 y S28 del SWAP para
+--         llevar un registro al BusDatos sin modificarlo.
 -- ════════════════════════════════════════════════════════════════════════════
 
 
@@ -1249,7 +1333,14 @@ ENTITY control IS
     -- 1.8 Supervisión y Depuración
     -- ------------------------------------------------------------------------
     fin      : OUT std_logic;                    -- '1' indica ejecución detenida (estado S11)
-    idEstado : OUT std_logic_vector (4 DOWNTO 0) -- Identificador binario del estado (0..31)
+    idEstado : OUT std_logic_vector (4 DOWNTO 0); -- Identificador binario del estado (0..31)
+
+    -- ------------------------------------------------------------------------
+    -- 1.9 Registro Temporal T (nuevo hardware, se agrega al final de la lista
+    --     de puertos para no mover la posición de los pines existentes)
+    -- ------------------------------------------------------------------------
+    LT   : OUT std_logic;              -- Load T: T captura BusDatos en el flanco de subida
+    SalT : OUT std_logic               -- Habilita la salida de T hacia BusDatos
   );
 END ENTITY control;
 
@@ -1259,7 +1350,7 @@ END ENTITY control;
 -- ════════════════════════════════════════════════════════════════════════════
 ARCHITECTURE una OF control IS
 
-  -- 2.1 Conjunto de estados de la FSM (26 estados válidos: S00 a S25):
+  -- 2.1 Conjunto de estados de la FSM (30 estados válidos: S00 a S29):
   --     • S00         : Reinicio / limpieza inicial
   --     • S01 - S02   : Búsqueda (Fetch) y decodificación de opcode
   --                     (una sola operación dividida en dos estados)
@@ -1275,11 +1366,14 @@ ARCHITECTURE una OF control IS
   --     • S23         : LOAD R0 ← M(HL) (opcode 72)
   --     • S24         : STORE M(HL) ← R0(opcode 73)
   --     • S25         : MOV R1 ← R0     (opcode 4B)
+  --     • S26         : MOV R1 ← R2     (opcode 4C)
+  --     • S27 - S29   : SWAP R0 ↔ R1 con el registro temporal T (opcode 4D)
+  --                     S27: T ← R0 | S28: R0 ← R1 | S29: R1 ← T
   TYPE ESTADOS IS (
     S00, S01, S02, S03, S04, S05, S06, S07,
     S08, S09, S10, S11, S12, S13, S14, S15,
     S16, S17, S18, S19, S20, S21, S22, S23,
-    S24, S25
+    S24, S25, S26, S27, S28, S29
   );
 
   -- 2.2 Señales internas de estado presente (flip-flops) y estado siguiente
@@ -1367,6 +1461,10 @@ BEGIN
           edo_sig &lt;= S22;
         ELSIF CO = x"4B" THEN          -- MOV R1 ← R0 (1 byte)
           edo_sig &lt;= S25;
+        ELSIF CO = x"4C" THEN          -- MOV R1 ← R2 (1 byte)
+          edo_sig &lt;= S26;
+        ELSIF CO = x"4D" THEN          -- SWAP R0 ↔ R1 con T (1 byte, 3 estados: S27 → S28 → S29)
+          edo_sig &lt;= S27;
         ELSIF CO = x"FF" THEN          -- FIN: detiene el procesador
           edo_sig &lt;= S11;
         ELSE                           -- Opcode no reconocido: NOP (solo la búsqueda
@@ -1468,6 +1566,20 @@ BEGIN
         edo_sig &lt;= S01;
       WHEN S25 =&gt;                      -- Fin de MOV R1 ← R0 (x"4B")
         edo_sig &lt;= S01;
+      WHEN S26 =&gt;                      -- Fin de MOV R1 ← R2 (x"4C")
+        edo_sig &lt;= S01;
+
+      -- ======================================================================
+      -- 4.5 Intercambio R0 ↔ R1 con el registro temporal T (SWAP, x"4D")
+      --     Secuencia lineal de 3 estados; no depende de CO ni de Flags.
+      --     S27: T ← R0 | S28: R0 ← R1 | S29: R1 ← T  → regresa a la búsqueda
+      -- ======================================================================
+      WHEN S27 =&gt;                      -- SWAP (1/3): T ← R0
+        edo_sig &lt;= S28;
+      WHEN S28 =&gt;                      -- SWAP (2/3): R0 ← R1
+        edo_sig &lt;= S29;
+      WHEN S29 =&gt;                      -- SWAP (3/3): R1 ← T → fin de SWAP (x"4D")
+        edo_sig &lt;= S01;
 
       -- Protección ante estado inválido: reinicia la FSM de forma segura
       WHEN OTHERS =&gt;
@@ -1509,6 +1621,8 @@ BEGIN
     SalAlu   &lt;= '0';                   -- Buffer de salida de ALU en alta impedancia
     LF       &lt;= '0';
     fin      &lt;= '0';
+    LT       &lt;= '0';                   -- T no captura el bus
+    SalT     &lt;= '0';                   -- Salida de T en alta impedancia
 
     CASE (edo_pre) IS
 
@@ -1663,7 +1777,7 @@ BEGIN
         SalAlu   &lt;= '1';
         LF       &lt;= '1';
 
-      -- ---------------- Extensiones de Instrucciones (S20 - S25) ----------------
+      -- ---------------- Extensiones de Instrucciones (S20 - S26) ----------------
       WHEN S20 =&gt;                      -- MOV R2 ← R1 (opcode 48)
         idEstado &lt;= "10100";           -- id = 20
         SelRegW  &lt;= "010";             -- Destino: R2 (único estado que escribe en R2)
@@ -1713,6 +1827,37 @@ BEGIN
         SelRegRA &lt;= "000";             -- Puerto A lee R0
         ope      &lt;= "000";             -- Paso directo (A)
         SalAlu   &lt;= '1';               -- ALU coloca R0 en BusDatos (sin LF)
+
+      WHEN S26 =&gt;                      -- MOV R1 ← R2 (opcode 4C)
+        idEstado &lt;= "11010";           -- id = 26
+        SelRegW  &lt;= "001";             -- Destino: R1
+        wr       &lt;= '1';               -- Habilita escritura en R1
+        SelRegRA &lt;= "010";             -- Puerto A lee R2 (único estado que lee R2)
+        ope      &lt;= "000";             -- Paso directo (A)
+        SalAlu   &lt;= '1';               -- ALU coloca R2 en BusDatos (sin LF)
+
+      -- ---------------- Intercambio R0 ↔ R1 con T (S27 - S29) ----------------
+      --     Un solo emisor en el BusDatos por estado: ALU en S27 y S28, T en S29.
+      WHEN S27 =&gt;                      -- SWAP (1/3): T ← R1 (opcode 4D)
+        idEstado &lt;= "11011";           -- id = 27
+        SelRegRA &lt;= "001";             -- Puerto A lee R1
+        ope      &lt;= "000";             -- Paso directo (A)
+        SalAlu   &lt;= '1';               -- ALU coloca R1 en BusDatos
+        LT       &lt;= '1';               -- T captura BusDatos
+
+      WHEN S28 =&gt;                      -- SWAP (2/3): R1 ← R0
+        idEstado &lt;= "11100";           -- id = 28
+        SelRegW  &lt;= "001";             -- Destino: R1
+        wr       &lt;= '1';               -- Habilita escritura en R1
+        SelRegRA &lt;= "000";             -- Puerto A lee R0
+        ope      &lt;= "000";             -- Paso directo (A)
+        SalAlu   &lt;= '1';               -- ALU coloca R0 en BusDatos
+
+      WHEN S29 =&gt;                      -- SWAP (3/3): R0 ← T
+        idEstado &lt;= "11101";           -- id = 29
+        SelRegW  &lt;= "000";             -- Destino: R0
+        wr       &lt;= '1';               -- Habilita escritura en R0
+        SalT     &lt;= '1';               -- T coloca su valor en BusDatos
 
       -- ---------------- Estado Ilegal ----------------
       WHEN OTHERS =&gt;
